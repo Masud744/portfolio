@@ -3,8 +3,10 @@ import ExperienceCard from "../../components/experienceCard/ExperienceCard.jsx";
 import "./ExperienceAccordion.css";
 
 export default function ExperienceAccordion({ sections, theme }) {
-  // Start with first section open by default
-  const [openSections, setOpenSections] = useState({ 0: true });
+  // Open all sections by default so research and open-source roles are immediately visible
+  const [openSections, setOpenSections] = useState(() =>
+    Object.fromEntries(sections.map((_, i) => [i, true]))
+  );
 
   const toggleSection = (index) => {
     setOpenSections((prev) => ({

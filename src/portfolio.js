@@ -477,29 +477,13 @@ export const certifications = {
 // Experience Page
 export const experience = {
   title: "Experience",
-  subtitle: "Training, Engineering & Open Source",
+  subtitle: "Research, Open Source & Training",
   description:
-    "Specialized technical training in immersive technologies (AR/VR/XR) and edge AI, alongside production firmware architecture and global open-source libraries.",
+    "Active AI-IoT research at UFTB, open-source ESP32 library maintenance on the Arduino Library Manager, and specialized technical training.",
   header_image_path: "experience.svg",
   sections: [
     {
-      title: "Training",
-      experiences: [
-        {
-          title: "AI for Immersive Technology (BDSET)",
-          company: "Kaliakoir Hi-Tech Park, Gazipur",
-          company_url: "https://bdset.gov.bd/",
-          logo_path: "ict_logo.png",
-          duration: "Oct 2025 – Present",
-          location: "Kaliakoir Hi-Tech Park, Gazipur",
-          description:
-            "• Gaining hands-on experience in AI/ML, deep learning, and immersive technologies (AR, VR, MR, and XR).\n• Developing real-world applications in edge artificial intelligence, computer vision, and intelligent system design.",
-          color: "#0284c7",
-        },
-      ],
-    },
-    {
-      title: "Engineering & Open Source",
+      title: "Research & Open Source",
       experiences: [
         {
           title: "Research Assistant (AI and IoT Systems)",
@@ -513,15 +497,31 @@ export const experience = {
           color: "#0ea5e9",
         },
         {
-          title: "Open Source Developer — SmartProv (v3.0.2)",
+          title: "Open Source Developer | SmartProv (v3.0.2)",
           company: "Official Arduino Library Registry",
-          company_url: "https://github.com/Masud744/SmartProv",
+          company_url: "https://docs.arduino.cc/libraries/smartprov/",
           logo_path: "arduino_logo.png",
           duration: "Apr 2026 – Present",
           location: "Open Source / Global",
           description:
-            "Captive-portal Wi-Fi provisioning library for the ESP32 family (S2, S3, C2, C3, C6) and ESP8266, published on the official Arduino Library Manager. Built with a non-blocking state machine, PROGMEM response streaming (saves ~16 KB RAM), fallback across up to 3 saved networks, onWrongPassword callback, NVS and EEPROM persistence, 150 ms debounced hardware reset, and ESP-IDF Wi-Fi driver cache flush.",
+            "• Authored and published SmartProv (v3.0.2) on the Arduino Library Manager, a captive-portal Wi-Fi provisioning library for the ESP32 family (S2, S3, C2, C3, C6) and ESP8266 with dynamic config fields and mDNS.\n• Built a non-blocking state machine with PROGMEM response streaming (saves ~16 KB RAM), fallback across up to 3 saved networks, and an onWrongPassword callback for immediate re-provisioning.\n• Implemented persistent NVS and EEPROM storage with 150 ms debounced hardware reset and ESP-IDF Wi-Fi driver cache flush (WiFi.disconnect(true, true)) to prevent ghost reconnections.",
           color: "#00979D",
+        },
+      ],
+    },
+    {
+      title: "Training",
+      experiences: [
+        {
+          title: "AI for Immersive Technology (BDSET)",
+          company: "Bangladesh Hi-Tech Park Authority (BDSET)",
+          company_url: "https://bdset.gov.bd/",
+          logo_path: "ict_logo.png",
+          duration: "Oct 2025 – Present",
+          location: "Kaliakoir Hi-Tech Park, Gazipur",
+          description:
+            "• Gaining hands-on experience in AI/ML, deep learning, and immersive technologies (AR, VR, MR, and XR).\n• Building applied edge AI and computer vision prototypes.",
+          color: "#0284c7",
         },
       ],
     },
