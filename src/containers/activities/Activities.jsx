@@ -7,8 +7,6 @@ import {
   FiMapPin,
   FiExternalLink,
   FiAward,
-  FiUsers,
-  FiCpu,
 } from "react-icons/fi";
 import { getImage } from "../../utils/imageLoader";
 import developerActivity from "../../assets/images/developerActivity.svg";
@@ -58,129 +56,66 @@ export default function Activities(props) {
 
             <div className="competitions-grid">
               {activitiesSection.competitions.map((comp, idx) => {
-                const logoSrc = comp.image ? getImage(comp.image) : null;
+                const imgSrc = comp.image ? getImage(comp.image) : null;
                 return (
                   <div
                     key={idx}
-                    className="competition-card"
+                    className="activity-card"
                     style={{ backgroundColor: theme.body }}
                   >
-                    <div className="competition-header-row">
-                      {logoSrc && (
-                        <div
-                          className="comp-logo-box"
-                          style={{ backgroundColor: comp.image_bg || "#ffffff" }}
+                    {imgSrc && (
+                      <div
+                        className="activity-card-media-wrap comp-card-media-wrap"
+                        style={{ backgroundColor: comp.image_bg || "#ffffff" }}
+                      >
+                        <a
+                          href={imgSrc}
+                          target="_blank"
+                          rel="noopener noreferrer"
+                          className="activity-media-anchor"
+                          title={`View ${comp.role} logo`}
                         >
-                          <img src={logoSrc} alt={comp.title} loading="lazy" />
-                        </div>
-                      )}
-                      <div className="competition-header-content">
-                        <div className="competition-card-top">
-                          <span
-                            className={`comp-rank-badge rank-${comp.rankType || "default"}`}
-                          >
-                            <FiAward /> {comp.rank}
-                          </span>
-                          <span
-                            className="comp-date-text"
-                            style={{ color: theme.text }}
-                          >
-                            <FiCalendar /> {comp.date}
-                          </span>
-                        </div>
-                        {comp.rankDetail && (
-                          <div className="comp-rank-detail">{comp.rankDetail}</div>
-                        )}
-                      </div>
-                    </div>
-
-                    <h3 className="competition-title" style={{ color: theme.text }}>
-                      {comp.title}
-                    </h3>
-
-                    <div className="competition-meta-row" style={{ color: theme.text }}>
-                      <FiMapPin /> <span>{comp.location}</span>
-                    </div>
-
-                    {comp.project && (
-                      <div className="competition-project" style={{ color: theme.text }}>
-                        <FiCpu /> <span>{comp.project}</span>
+                          <img
+                            src={imgSrc}
+                            alt={comp.role}
+                            className="activity-card-img fit-contain-padded"
+                            loading="lazy"
+                          />
+                          <div className="activity-media-hover-overlay">
+                            <span>View Image ↗</span>
+                          </div>
+                        </a>
                       </div>
                     )}
 
-                    {comp.team && (
-                      <div className="competition-team" style={{ color: theme.text }}>
-                        <FiUsers />
-                        <span>
-                          <strong>{comp.team}</strong>
-                          {comp.role ? ` (${comp.role})` : ""}
-                          {comp.teammates ? ` · ${comp.teammates}` : ""}
+                    <div className="activity-card-body">
+                      <div className="activity-card-meta">
+                        <span className="activity-duration-badge">
+                          <FiAward /> {comp.badge}
+                        </span>
+                        <span
+                          className="activity-location-badge"
+                          style={{ color: theme.text }}
+                        >
+                          <FiCalendar /> {comp.duration}
                         </span>
                       </div>
-                    )}
+
+                      <h3 className="activity-role" style={{ color: theme.text }}>
+                        {comp.role}
+                      </h3>
+                      <div className="activity-org">{comp.organization}</div>
+                      <p
+                        className="activity-desc"
+                        style={{ color: theme.text, marginBottom: 0 }}
+                      >
+                        {comp.description}
+                      </p>
+                    </div>
                   </div>
                 );
               })}
             </div>
-
-            {activitiesSection.participations?.length > 0 && (
-              <div className="participation-strip">
-                <h3 className="participation-heading" style={{ color: theme.text }}>
-                  Also Participated &amp; Ongoing
-                </h3>
-                <div className="participation-list">
-                  {activitiesSection.participations.map((item, idx) => {
-                    const logoSrc = item.image ? getImage(item.image) : null;
-                    return (
-                      <div
-                        key={idx}
-                        className="participation-item"
-                        style={{ backgroundColor: theme.body }}
-                      >
-                        <div className="participation-flex">
-                          {logoSrc && (
-                            <div
-                              className="comp-logo-box participation-logo-box"
-                              style={{ backgroundColor: item.image_bg || "#ffffff" }}
-                            >
-                              <img src={logoSrc} alt={item.title} loading="lazy" />
-                            </div>
-                          )}
-                          <div className="participation-body">
-                            <div className="participation-item-header">
-                              <span
-                                className="participation-title"
-                                style={{ color: theme.text }}
-                              >
-                                {item.title}
-                              </span>
-                              <span className="participation-status-pill">
-                                {item.status} · {item.date}
-                              </span>
-                            </div>
-                            <div className="participation-org">{item.organizer}</div>
-                            {item.project && (
-                              <div
-                                className="participation-project"
-                                style={{ color: theme.text }}
-                              >
-                                Project: {item.project}
-                              </div>
-                            )}
-                            <div
-                              className="participation-detail"
-                              style={{ color: theme.text }}
-                            >
-                              {item.detail}
-                            </div>
-                          </div>
-                        </div>
-                      </div>
-                    );
-                  })}
-                </div>
-              </div>
-            )}
           </section>
         )}
 
