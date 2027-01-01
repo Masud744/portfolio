@@ -235,8 +235,287 @@
   border-color: #2563eb;
 }
 
+.activities-subsection {
+  margin-bottom: 3.25rem;
+}
+
+.activities-subsection:last-child {
+  margin-bottom: 0;
+}
+
+.activities-section-header {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  margin-bottom: 22px;
+}
+
+.activities-section-title {
+  font-size: 28px;
+  font-weight: 700;
+  margin: 0;
+  color: #001C55;
+  white-space: nowrap;
+  font-family: "Google Sans Bold", -apple-system, sans-serif;
+}
+
+.activities-title-divider {
+  flex: 1;
+  height: 1px;
+  background: rgba(0, 28, 85, 0.14);
+}
+
+.competitions-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 18px;
+  width: 100%;
+}
+
+@media (min-width: 1201px) {
+  .competitions-grid .competition-card:first-child {
+    grid-column: 1 / -1;
+    border-left: 4px solid #10b981;
+  }
+}
+
+.competition-card {
+  border: 1px solid rgba(0, 28, 85, 0.12);
+  border-radius: 14px;
+  padding: 18px 20px;
+  box-shadow: 0 4px 14px rgba(0, 28, 85, 0.04);
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  transition: all 0.25s ease;
+  box-sizing: border-box;
+}
+
+.competition-card:hover {
+  border-color: #2563eb;
+  box-shadow: 0 8px 24px rgba(37, 99, 235, 0.12);
+  transform: translateY(-3px);
+}
+
+.competition-card-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.comp-rank-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  font-size: 0.72rem;
+  font-weight: 700;
+  padding: 4px 10px;
+  border-radius: 16px;
+  color: #2563eb;
+  background: rgba(37, 99, 235, 0.09);
+  border: 1px solid rgba(37, 99, 235, 0.24);
+}
+
+.comp-rank-badge.rank-international {
+  color: #047857;
+  background: rgba(16, 185, 129, 0.1);
+  border-color: rgba(16, 185, 129, 0.3);
+}
+
+.comp-rank-badge.rank-podium {
+  color: #b45309;
+  background: rgba(245, 158, 11, 0.12);
+  border-color: rgba(245, 158, 11, 0.32);
+}
+
+.comp-rank-badge.rank-qualified {
+  color: #0369a1;
+  background: rgba(14, 165, 233, 0.1);
+  border-color: rgba(14, 165, 233, 0.3);
+}
+
+.comp-date-text {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  font-size: 0.72rem;
+  font-weight: 600;
+  opacity: 0.75;
+}
+
+.comp-rank-detail {
+  font-size: 0.76rem;
+  font-weight: 600;
+  color: #2563eb;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+}
+
+.competition-title {
+  font-size: 1.02rem;
+  font-weight: 700;
+  line-height: 1.35;
+  margin: 0;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+}
+
+.competition-meta-row,
+.competition-project,
+.competition-team {
+  display: flex;
+  align-items: flex-start;
+  gap: 7px;
+  font-size: 0.82rem;
+  line-height: 1.45;
+  opacity: 0.85;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+}
+
+.competition-meta-row svg,
+.competition-project svg,
+.competition-team svg {
+  flex-shrink: 0;
+  margin-top: 3px;
+  color: #2563eb;
+}
+
+.competition-team {
+  margin-top: auto;
+  padding-top: 6px;
+  border-top: 1px dashed rgba(0, 28, 85, 0.12);
+}
+
+.participation-strip {
+  margin-top: 22px;
+}
+
+.participation-heading {
+  font-size: 1rem;
+  font-weight: 700;
+  margin: 0 0 12px 0;
+  opacity: 0.85;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+}
+
+.participation-list {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 14px;
+}
+
+.participation-item {
+  border: 1px solid rgba(0, 28, 85, 0.12);
+  border-left: 3px solid #2563eb;
+  border-radius: 10px;
+  padding: 14px 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  box-sizing: border-box;
+}
+
+.participation-item-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.participation-title {
+  font-size: 0.94rem;
+  font-weight: 700;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+}
+
+.participation-status-pill {
+  font-size: 0.7rem;
+  font-weight: 700;
+  color: #2563eb;
+  background: rgba(37, 99, 235, 0.08);
+  border: 1px solid rgba(37, 99, 235, 0.2);
+  padding: 2px 9px;
+  border-radius: 14px;
+}
+
+.participation-org {
+  font-size: 0.8rem;
+  font-weight: 600;
+  color: #2563eb;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+}
+
+.participation-project,
+.participation-detail {
+  font-size: 0.8rem;
+  line-height: 1.45;
+  opacity: 0.84;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+}
+
+.campus-roles-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 18px;
+  margin-top: 20px;
+}
+
+.campus-role-card {
+  border: 1px solid rgba(0, 28, 85, 0.12);
+  border-radius: 14px;
+  padding: 18px 20px;
+  box-shadow: 0 4px 14px rgba(0, 28, 85, 0.04);
+  display: flex;
+  flex-direction: column;
+  transition: all 0.25s ease;
+  box-sizing: border-box;
+}
+
+.campus-role-card:hover {
+  border-color: #2563eb;
+  box-shadow: 0 8px 24px rgba(37, 99, 235, 0.1);
+  transform: translateY(-3px);
+}
+
+.memberships-bar {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-top: 22px;
+  padding-top: 16px;
+  border-top: 1px solid rgba(0, 28, 85, 0.1);
+}
+
+.memberships-label {
+  font-size: 0.86rem;
+  font-weight: 700;
+  opacity: 0.82;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+}
+
+.memberships-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.membership-pill {
+  font-size: 0.78rem;
+  font-weight: 600;
+  color: #2563eb;
+  background: rgba(37, 99, 235, 0.07);
+  border: 1px solid rgba(37, 99, 235, 0.2);
+  padding: 4px 12px;
+  border-radius: 16px;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+}
+
 @media (max-width: 1200px) {
-  .activities-grid {
+  .activities-grid,
+  .competitions-grid,
+  .campus-roles-grid {
     grid-template-columns: repeat(2, minmax(0, 1fr));
     gap: 18px;
   }
@@ -258,10 +537,18 @@
   .activities-subheading {
     text-align: center;
   }
+  .activities-section-title {
+    font-size: 23px;
+  }
+  .participation-list {
+    grid-template-columns: 1fr;
+  }
 }
 
 @media (max-width: 640px) {
-  .activities-grid {
+  .activities-grid,
+  .competitions-grid,
+  .campus-roles-grid {
     grid-template-columns: 1fr;
     gap: 16px;
   }

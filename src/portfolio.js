@@ -333,8 +333,8 @@ export const certifications = {
       color_code: "#f8fafc",
     },
     {
-      title: "Participant, Mini RoboSoccer Segment",
-      subtitle: "National Robotics Championship (NRC) • BUBT / IUBAT",
+      title: "Quarterfinalist, Mini RoboSoccer Segment",
+      subtitle: "National Robotics Championship (NRC) 2025 • BUBT",
       skills: ["Autonomous & RC Robots", "RoboSoccer"],
       logo_path: "nrc_logo.png",
       certificate_link: "https://nationalroboticschampionship.org",
@@ -627,12 +627,115 @@ export const aboutSection = {
   ],
 };
 
-// Activities & Leadership Data (from Master CV)
+// Activities, Competitions & Leadership Data
 export const activitiesSection = {
   title: "Activities",
-  subtitle: "Leadership, Community & Competitive Engagements",
+  subtitle: "Competitions, Leadership & Community",
   description:
-    "Active participant and organizer across university robotics championships, technology clubs, and volunteer welfare units.",
+    "National and international innovation competitions, university robotics leadership, volunteering, and campus community roles.",
+  competitions: [
+    {
+      title: "WORTEC 2027 (World Technova STEM TVET Competition)",
+      rank: "Qualified · Upcoming",
+      rankDetail: "International",
+      rankType: "international",
+      date: "Feb 1, 2027",
+      location: "IYC, Kuala Lumpur, Malaysia",
+      project: "Smart Solar-Grid Energy Manager",
+      team: "PLAN B",
+      role: "Team Leader",
+      teammates: "Shihab",
+    },
+    {
+      title: "IRE Innovation Summit 2026",
+      rank: "4th Place",
+      rankDetail: "30 teams, 64 participants",
+      rankType: "podium",
+      date: "Dec 31, 2026",
+      location: "Dept. of IRE, UFTB",
+      project: "Smart Solar-Grid Energy Manager",
+      team: "PLAN B",
+      role: "Team Leader",
+      teammates: "Shihab",
+    },
+    {
+      title: "BRAC Frugal Innovation",
+      rank: "Round 2 Qualified",
+      rankDetail: "Next Round: Jan 20, 2027",
+      rankType: "qualified",
+      date: "Ongoing",
+      location: "Climate Adaptation for Agriculture & Livelihood",
+      project:
+        "Dana-Rokkha: Climate-Synchronized Post-Harvest Paddy Drying and Moisture Decision Engine",
+      team: "Team_nullify",
+      role: "Team Leader",
+      teammates: "Sufian, Rafi, Sajid",
+    },
+    {
+      title: "FastRoboX 1.0 (National Robotics Competition)",
+      rank: "Finalist",
+      rankDetail: "IoT Hackathon",
+      rankType: "finalist",
+      date: "Nov 14, 2026",
+      location: "BUBT, Mirpur, Dhaka",
+      project: "FastRobox Smart Classroom",
+      team: "UFTB-VORQEN",
+      role: "Team Leader",
+      teammates: "Shibli, Shihab, Rafi, Sufian",
+    },
+    {
+      title: "ImpactX: UFTB Innovation Challenge",
+      rank: "Finalist",
+      rankDetail: "Innovation Challenge",
+      rankType: "finalist",
+      date: "May 16, 2026",
+      location: "UFTB STEAM Club",
+      project:
+        "Autonomous IoT Aquaculture Boat for Precision Pond Monitoring",
+      team: "PLAN B",
+      role: "Team Leader",
+      teammates: "Shibli, Shihab, Rahat",
+    },
+    {
+      title: "ICT Olympiad 2026",
+      rank: "Semifinalist",
+      rankDetail: "",
+      rankType: "semifinalist",
+      date: "Apr 9, 2026",
+      location: "ICT Olympiad Bangladesh",
+    },
+    {
+      title: "National Robotics Championship (NRC) 2025",
+      rank: "Quarterfinalist",
+      rankDetail: "Mini RoboSoccer",
+      rankType: "quarterfinalist",
+      date: "Feb 7, 2025",
+      location: "BUBT, Mirpur, Dhaka",
+      team: "Algo77",
+      role: "Team Leader",
+      teammates: "Udoy, Shadikur",
+    },
+  ],
+  participations: [
+    {
+      title: "ZRF Science Fair 2026",
+      status: "Participant",
+      date: "Dec 23, 2026",
+      organizer: "Ziaur Rahman Foundation",
+      detail:
+        "Engineering & Innovation (Energy subsection), 300+ participants. Team Leader.",
+      project: "Smart Solar-Grid Energy Manager",
+    },
+    {
+      title: "EATL Innovation Hub Startup Pitch Contest",
+      status: "Ongoing",
+      date: "Jan 2027",
+      organizer: "EATL Innovation Hub",
+      detail: "Team PLAN B (Leader). Teammates: Shibli, Shihab.",
+      project:
+        "SteamPulse: Non-Invasive Wireless Steam-Trap Health and Gas-Loss Monitoring Mesh",
+    },
+  ],
   activities: [
     {
       role: "Robo Soccer Segment Leader",
@@ -680,6 +783,30 @@ export const activitiesSection = {
         "Managed financial records, budget allocations, and logistic planning for voluntary campus blood donation drives.",
     },
   ],
+  campusRoles: [
+    {
+      role: "Class Representative (CR)",
+      organization: "IRE 5th Batch (প্রান্তর‘০৫), UFTB",
+      duration: "1st – 4th Semester",
+      description:
+        "Served as class representative coordinating academic schedules, faculty communication, and batch updates across the first four semesters.",
+    },
+    {
+      role: "Admission Test Volunteer",
+      organization: "GST Admission Test, UFTB",
+      duration: "2024–25 & 2025–26",
+      description:
+        "Supported exam-day logistics, venue guidance, and candidate assistance during the GST university admission tests.",
+    },
+    {
+      role: "Athletics & Inter-Department Sports",
+      organization: "UFTB 5th Batch (প্রান্তর‘০৫) & Dept. of IRE",
+      duration: "Undergraduate",
+      description:
+        "Captain of the 5th Batch (প্রান্তর‘০৫) football team. Played for the IRE inter-department football and cricket teams.",
+    },
+  ],
+  memberships: ["UFTB AI Community", "UFTB Sports Club", "UFTB Math Squad"],
 };
 
 // Testimonials Section Data
