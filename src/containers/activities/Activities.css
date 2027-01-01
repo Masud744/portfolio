@@ -302,12 +302,18 @@
   object-position: center;
 }
 
+.activity-card-img.fit-contain-flush {
+  object-fit: contain;
+  object-position: center;
+  padding: 0;
+}
+
 .campus-media-wrap {
   height: 175px;
 }
 
 .athletics-media-wrap {
-  height: 245px;
+  height: 195px;
 }
 
 .competition-header-row {
@@ -531,7 +537,7 @@
 
 .athletics-grid {
   display: grid;
-  grid-template-columns: repeat(2, minmax(0, 1fr));
+  grid-template-columns: repeat(3, minmax(0, 1fr));
   gap: 20px;
   margin-top: 22px;
 }

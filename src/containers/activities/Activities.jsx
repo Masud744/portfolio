@@ -356,7 +356,11 @@ export default function Activities(props) {
                           <img
                             src={imgSrc}
                             alt={item.role}
-                            className="activity-card-img fit-cover-center"
+                            className={`activity-card-img ${
+                              item.image_fit === "contain"
+                                ? "fit-contain-flush"
+                                : "fit-cover-center"
+                            }`}
                             loading="lazy"
                           />
                           <div className="activity-media-hover-overlay">

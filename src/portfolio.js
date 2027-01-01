@@ -845,14 +845,24 @@ export const activitiesSection = {
         "Captained the UFTB 5th Batch (প্রান্তর‘০৫) football team across campus matches and tournaments.",
     },
     {
-      role: "Inter-Department Football & Cricket Player",
+      role: "Inter-Department Football Player",
       organization: "Dept. of IRE, UFTB",
       duration: "Player",
       image: "ire_sports_team.jpg",
       image_bg: "#f8fafc",
       image_fit: "cover",
       description:
-        "Represented the Department of IRE as a player in inter-department football and cricket competitions.",
+        "Represented the Department of IRE as a player in inter-department football competitions.",
+    },
+    {
+      role: "Inter-Department Cricket Player",
+      organization: "Dept. of IRE, UFTB",
+      duration: "Player",
+      image: "ire_cricket_team.jpg",
+      image_bg: "#e8eef5",
+      image_fit: "contain",
+      description:
+        "Represented the Department of IRE as a player in inter-department cricket competitions.",
     },
   ],
   memberships: [
