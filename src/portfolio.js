@@ -95,7 +95,8 @@ export const skills = {
       fileName: "FullStackImg",
       skills: [
         "⚡ Bare-metal C/C++ firmware, FreeRTOS deterministic task scheduling, and ESP32 dual-core architectures",
-        "⚡ Wireless sensor telemetry via LoRa (SX1278), MQTT Mosquitto, and Bluetooth Low Energy (BLE)",
+        "⚡ KiCad PCB design and power-path hardware (reverse-polarity protection, isolated 1S Li-ion charging, regulated 5 V and 3.3 V rails)",
+        "⚡ Wireless sensor telemetry via LoRa (SX1278), MQTT over TLS, and Bluetooth Low Energy (BLE)",
         "⚡ Safe OTA firmware updates with SHA-256 validation, dual boot partition, and automated watchdog rollback",
         "⚡ Arduino Library Manager package SmartProv (v3.0.2) with NVS and EEPROM persistence, PROGMEM streaming (~16 KB RAM saved), and multi-network fallback",
       ],
@@ -156,7 +157,7 @@ export const skills = {
       title: "Edge AI & Computer Vision",
       fileName: "DataScienceImg",
       skills: [
-        "⚡ Real-time computer vision inference at 30–60 FPS using YOLOv8, MediaPipe (468 facial mesh landmarks), and OpenCV",
+        "⚡ Real-time computer vision inference at 30–60 FPS using YOLOv8, MediaPipe (478 facial mesh landmarks), and OpenCV",
         "⚡ Model acceleration and edge optimization using ONNX Runtime, TensorRT, and 8-bit quantization",
         "⚡ Explainable AI (XAI) using TreeSHAP and Grad-CAM for clinical and agricultural decision transparency",
         "⚡ Multimodal AI sensor fusion combining camera streams with microclimate time-series telemetry",
@@ -203,9 +204,9 @@ export const skills = {
       title: "Cloud IoT & Full-Stack Telemetry",
       fileName: "CloudInfraImg",
       skills: [
-        "⚡ Asynchronous microservices and REST APIs using FastAPI, WebSockets, and Docker containerization",
+        "⚡ Asynchronous microservices and REST APIs using FastAPI, WebSockets, Azure, and Docker containerization",
         "⚡ Time-series data streaming and storage with InfluxDB Cloud, PostgreSQL, and Supabase",
-        "⚡ Real-time responsive telemetry dashboards built with modern React, Vite, and Tailwind CSS",
+        "⚡ Real-time monitoring dashboards and mobile apps built with React, Vite, Tailwind CSS, Flutter, and Dart",
         "⚡ Automated firmware compilation and releases using GitHub Actions CI/CD pipelines",
       ],
       softwareSkills: [
@@ -589,20 +590,21 @@ export const aboutSection = {
       id: "01",
       icon: "cpu",
       title: "Embedded Firmware & RTOS",
-      focus: "Microcontroller Architecture & Low-Level Control",
+      focus: "Microcontroller Architecture & Power-Path Hardware",
       points: [
         "C/C++ firmware development on ESP32, ESP8266, and STM32 platforms.",
+        "KiCad PCB design and power-path schematics with LTspice transient simulation.",
         "Real-time task scheduling, synchronization, and ISR handling with FreeRTOS.",
         "Dual-partition OTA firmware updates with CRC32 verification and flash rollback.",
-        "Bus interfacing over UART, SPI, I2C, and non-volatile memory management (NVS/EEPROM).",
+        "Bus interfacing over UART, SPI, I2C, and non-volatile memory management (NVS, EEPROM).",
       ],
-      tags: ["C/C++", "FreeRTOS", "ESP32", "STM32", "OTA Updates", "NVS Flash"],
+      tags: ["C/C++", "FreeRTOS", "ESP32", "STM32", "KiCad PCB", "OTA Updates", "NVS Flash"],
     },
     {
       id: "02",
       icon: "eye",
       title: "Edge AI & Computer Vision",
-      focus: "On-Device Inference & Model Interpretation",
+      focus: "Applied Vision & Explainable AI",
       points: [
         "Real-time object detection and facial landmark tracking using YOLOv8, MediaPipe, and OpenCV.",
         "Quantized model deployment (TinyML, ONNX Runtime) optimized for edge hardware.",
@@ -616,11 +618,11 @@ export const aboutSection = {
       title: "Wireless Telemetry & IoT",
       focus: "Sensor Networks & Cloud Telemetry",
       points: [
-        "Long-range sensor telemetry using LoRa (SX1278) and lightweight MQTT messaging.",
-        "Backend API services and real-time streaming using FastAPI and WebSockets.",
-        "Time-series sensor data logging and monitoring dashboards with InfluxDB and React.",
+        "Long-range sensor telemetry using LoRa (SX1278) and encrypted MQTT over TLS messaging.",
+        "Backend API services and real-time streaming using FastAPI, Azure, and WebSockets.",
+        "Time-series sensor logging, dashboards, and mobile apps with InfluxDB, Supabase, React, and Flutter.",
       ],
-      tags: ["LoRa SX1278", "MQTT", "FastAPI", "InfluxDB", "WebSockets"],
+      tags: ["LoRa SX1278", "MQTT / TLS", "FastAPI", "Supabase", "Azure", "InfluxDB", "Flutter"],
     },
   ],
 };

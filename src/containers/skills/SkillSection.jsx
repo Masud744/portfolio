@@ -34,7 +34,7 @@ function GetSkillSvg(props) {
 import {
   SiCplusplus,
   SiEspressif,
-  SiArduino,
+  SiPlatformio,
   SiLinux,
   SiPython,
   SiPytorch,
@@ -45,8 +45,11 @@ import {
   SiFastapi,
   SiDocker,
   SiPostgresql,
+  SiSupabase,
   SiInfluxdb,
   SiReact,
+  SiFlutter,
+  SiDart,
   SiMqtt,
   SiGit,
   SiStmicroelectronics,
@@ -55,6 +58,14 @@ import {
   SiKicad,
   SiTensorflow,
 } from "react-icons/si";
+
+function AzureLogo({ size = 18 }) {
+  return (
+    <svg width={size} height={size} viewBox="0 0 24 24" fill="none">
+      <path d="M13.05 2L4.2 19.3h4.6l4.6-9.5 2.4 5.2H11.4l-1.9 4.3h10.3L13.05 2z" fill="#0078D4" />
+    </svg>
+  );
+}
 
 function FreeRtosLogo({ size = 18 }) {
   return (
@@ -115,7 +126,7 @@ const techRow1 = [
   { name: "FreeRTOS", Icon: FreeRtosLogo, color: "#00A859", bg: "rgba(0, 168, 89, 0.1)" },
   { name: "ESP32 / ESP8266", Icon: SiEspressif, color: "#E7352C", bg: "rgba(231, 53, 44, 0.1)" },
   { name: "STM32 ARM", Icon: SiStmicroelectronics, color: "#03234B", bg: "rgba(3, 35, 75, 0.1)" },
-  { name: "Arduino IDE", Icon: SiArduino, color: "#00979D", bg: "rgba(0, 151, 157, 0.1)" },
+  { name: "PlatformIO", Icon: SiPlatformio, color: "#F68212", bg: "rgba(246, 130, 18, 0.1)" },
   { name: "LoRa SX1278", Icon: LoraLogo, color: "#ea580c", bg: "rgba(234, 88, 12, 0.1)" },
   { name: "Linux / POSIX", Icon: SiLinux, color: "#ca8a04", bg: "rgba(202, 138, 4, 0.1)" },
   { name: "Python 3.x", Icon: SiPython, color: "#3776AB", bg: "rgba(55, 118, 171, 0.1)" },
@@ -132,8 +143,12 @@ const techRow2 = [
   { name: "FastAPI", Icon: SiFastapi, color: "#009688", bg: "rgba(0, 150, 136, 0.1)" },
   { name: "Docker", Icon: SiDocker, color: "#2496ED", bg: "rgba(36, 150, 237, 0.1)" },
   { name: "PostgreSQL", Icon: SiPostgresql, color: "#4169E1", bg: "rgba(65, 105, 225, 0.1)" },
+  { name: "Supabase", Icon: SiSupabase, color: "#3ECF8E", bg: "rgba(62, 207, 142, 0.12)" },
+  { name: "Azure", Icon: AzureLogo, color: "#0078D4", bg: "rgba(0, 120, 212, 0.1)" },
   { name: "InfluxDB Cloud", Icon: SiInfluxdb, color: "#22ADF6", bg: "rgba(34, 173, 246, 0.1)" },
   { name: "React.js", Icon: SiReact, color: "#61DAFB", bg: "rgba(97, 218, 251, 0.12)" },
+  { name: "Flutter", Icon: SiFlutter, color: "#02569B", bg: "rgba(2, 86, 155, 0.1)" },
+  { name: "Dart", Icon: SiDart, color: "#0175C2", bg: "rgba(1, 117, 194, 0.1)" },
   { name: "MQTT Mosquitto", Icon: SiMqtt, color: "#660066", bg: "rgba(102, 0, 102, 0.1)" },
   { name: "Git / CI/CD", Icon: SiGit, color: "#F05032", bg: "rgba(240, 80, 50, 0.1)" },
   { name: "Raspberry Pi", Icon: SiRaspberrypi, color: "#C51A4A", bg: "rgba(197, 26, 74, 0.1)" },
@@ -160,7 +175,7 @@ export default function SkillSection({ theme }) {
 
             <Fade right duration={900} distance="30px" className="skills-domain-fade-right">
               <div className="skills-content-col">
-                <span className="skills-domain-overline">Domain Expert</span>
+                <span className="skills-domain-overline">Core Focus</span>
                 <h2 className="skills-domain-title" style={{ color: theme.text }}>
                   {skill.title}
                 </h2>
