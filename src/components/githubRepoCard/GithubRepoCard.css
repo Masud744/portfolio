@@ -7,18 +7,15 @@
   padding: 16px;
   box-sizing: border-box;
   box-shadow: 0 4px 14px rgba(0, 0, 0, 0.05);
-  transition: transform 0.18s ease, border-color 0.18s ease;
+  transition: border-color 0.15s ease;
   width: 100%;
   max-width: 100%;
   min-width: 0;
   overflow: hidden;
-  content-visibility: auto;
-  contain-intrinsic-size: 0 430px;
 }
 
 .notable-project-card:hover {
-  transform: translateY(-5px);
-  border-color: #0a66c2;
+  border-color: #2563eb;
 }
 
 .project-card-visual-wrapper {
@@ -131,7 +128,7 @@
   border-radius: 10px;
   font-size: 0.95rem;
   text-decoration: none;
-  transition: all 0.2s ease;
+  transition: background-color 0.15s ease, color 0.15s ease, border-color 0.15s ease;
 }
 
 .github-action-btn {
