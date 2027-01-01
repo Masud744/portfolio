@@ -785,6 +785,13 @@ export const activitiesSection = {
   ],
   campusRoles: [
     {
+      role: "Advisor",
+      organization: "UFTB Project Archive: An Open Students Community",
+      duration: "Ongoing",
+      description:
+        "Serves as an advisor for UFTB Project Archive: An Open Students Community.",
+    },
+    {
       role: "Class Representative (CR)",
       organization: "IRE 5th Batch (প্রান্তর‘০৫), UFTB",
       duration: "1st – 4th Semester",
