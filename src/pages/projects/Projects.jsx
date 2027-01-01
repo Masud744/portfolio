@@ -13,14 +13,15 @@ export default function Projects(props) {
   const [filter, setFilter] = useState("all");
   const [showAll, setShowAll] = useState(false);
 
-  // Exact 6 categories from Screenshot 5
+  // Categories including Automation so n8n and video pipeline repos are filterable
   const categories = [
     { key: "all", label: "All" },
-    { key: "software", label: "Software" },
     { key: "iot", label: "IoT" },
-    { key: "robotics", label: "Robotics" },
     { key: "ml", label: "Machine Learning" },
+    { key: "robotics", label: "Robotics" },
     { key: "web", label: "Web" },
+    { key: "software", label: "Software" },
+    { key: "automation", label: "Automation" },
   ];
 
   const filteredProjects = useMemo(() => {
@@ -54,7 +55,7 @@ export default function Projects(props) {
         <div className="projects-section-header">
           <div className="projects-title-wrapper">
             <h2 className="projects-section-title">
-              Other Notable Projects
+              {showAll || filter !== "all" ? "All Projects" : "Featured Projects"}
             </h2>
             <div className="projects-title-divider" />
           </div>

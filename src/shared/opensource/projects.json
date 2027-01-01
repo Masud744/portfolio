@@ -1,6 +1,70 @@
 {
   "data": [
     {
+      "id": "smartprov",
+      "name": "SmartProv (v3.0.2)",
+      "category": "IoT",
+      "categoryBadge": "EMBEDDED FIRMWARE",
+      "year": "2026",
+      "createdAt": "2026-04-16T00:00:00Z",
+      "url": "https://github.com/Masud744/SmartProv",
+      "liveUrl": "https://docs.arduino.cc/libraries/smartprov/",
+      "description": "Official Arduino Library for captive-portal Wi-Fi provisioning on the ESP32 family (S2, S3, C2, C3, C6) and ESP8266. Non-blocking state machine, PROGMEM streaming (~16 KB RAM saved), fallback across up to 3 saved networks, onWrongPassword callback, NVS/EEPROM persistence, and 150 ms debounced hardware reset.",
+      "primaryLanguage": {
+        "name": "C++",
+        "color": "#f34b7d"
+      },
+      "languages": [
+        {
+          "name": "C++",
+          "iconifyClass": "logos:c-plusplus"
+        },
+        {
+          "name": "Arduino",
+          "iconifyClass": "logos:arduino"
+        },
+        {
+          "name": "ESP32",
+          "iconifyClass": "simple-icons:espressif"
+        }
+      ],
+      "imageUrl": "/project_images/SmartProv.jpeg"
+    },
+    {
+      "id": "solar-aware-hems",
+      "name": "Smart Solar-Grid Energy Manager",
+      "category": "IoT",
+      "categoryBadge": "CLEANTECH & XAI",
+      "year": "2026",
+      "createdAt": "2026-01-15T00:00:00Z",
+      "url": "https://github.com/Masud744/solar-aware-hems",
+      "liveUrl": "https://solar-aware-hems.vercel.app",
+      "description": "4-channel, 8-relay dual-core ESP32 micro-subpanel for On-Grid, Off-Grid, and Hybrid solar setups. Features 1.5-2.0 kHz True-RMS AC sampling, 300 ms break-before-make interlocks, manual override switches, XGBoost solar/load forecasting (R2 ~0.95 / 0.59), TreeSHAP explanations, and BERC tariff BDT savings.",
+      "primaryLanguage": {
+        "name": "Python",
+        "color": "#3572A5"
+      },
+      "languages": [
+        {
+          "name": "Python",
+          "iconifyClass": "logos:python"
+        },
+        {
+          "name": "ESP32",
+          "iconifyClass": "simple-icons:espressif"
+        },
+        {
+          "name": "FastAPI",
+          "iconifyClass": "logos:fastapi"
+        },
+        {
+          "name": "Vercel",
+          "iconifyClass": "logos:vercel-icon"
+        }
+      ],
+      "imageUrl": "/project_images/solar-aware-hems.jpeg"
+    },
+    {
       "id": "esp32-dc-ups",
       "name": "ESP32 DC UPS",
       "category": "IoT",
@@ -29,6 +93,104 @@
         }
       ],
       "imageUrl": "/project_images/esp32-dc-ups.png"
+    },
+    {
+      "id": "proctorai",
+      "name": "ProctorAI",
+      "category": "ML",
+      "categoryBadge": "COMPUTER VISION",
+      "year": "2026",
+      "createdAt": "2026-04-01T00:00:00Z",
+      "url": "https://github.com/Masud744/ProctorAI",
+      "liveUrl": "https://ai-classroom-exam-monitoring.netlify.app",
+      "description": "Real-time dual-thread CV proctoring platform with canonical 3D solvePnP head pose (BIWI error 29.15 to 11.21 deg, 12.94 ms e2e), async 320 px YOLOv8n phone detection (90.9% precision) at 59.6 FPS, Linear SHAP temporal fusion (DAiSEE 0.787 AUROC), JWT RBAC, and zero-PII HMAC telemetry.",
+      "primaryLanguage": {
+        "name": "Python",
+        "color": "#3572A5"
+      },
+      "languages": [
+        {
+          "name": "Python",
+          "iconifyClass": "logos:python"
+        },
+        {
+          "name": "OpenCV",
+          "iconifyClass": "logos:opencv"
+        },
+        {
+          "name": "YOLOv8",
+          "iconifyClass": "simple-icons:ultralytics"
+        },
+        {
+          "name": "Supabase",
+          "iconifyClass": "logos:supabase-icon"
+        }
+      ],
+      "imageUrl": "/project_images/ProctorAI.png"
+    },
+    {
+      "id": "lab-report-lagbe",
+      "name": "Lab Report Lagbe?",
+      "category": "Web",
+      "categoryBadge": "AI & LATEX WORKSPACE",
+      "year": "2026",
+      "createdAt": "2026-11-16T00:00:00Z",
+      "url": "https://github.com/Masud744/Lab-Report-Lagbe",
+      "liveUrl": "https://lab-report-lagbe.onrender.com",
+      "description": "AI-powered academic lab report workspace built with FastAPI, Groq LLM, Firebase Auth and Firestore, Docker, and sandboxed TeX Live (pdflatex) to convert code and lab sheets into PDFs and Overleaf bundles.",
+      "primaryLanguage": {
+        "name": "Python",
+        "color": "#3572A5"
+      },
+      "languages": [
+        {
+          "name": "Python",
+          "iconifyClass": "logos:python"
+        },
+        {
+          "name": "FastAPI",
+          "iconifyClass": "logos:fastapi"
+        },
+        {
+          "name": "Firebase",
+          "iconifyClass": "logos:firebase"
+        },
+        {
+          "name": "Docker",
+          "iconifyClass": "logos:docker-icon"
+        }
+      ],
+      "imageUrl": "/project_images/lab-report-lagbe.png"
+    },
+    {
+      "id": "home-automation-fw",
+      "name": "IoT Home Energy Ecosystem",
+      "category": "IoT",
+      "categoryBadge": "SMART HOME IOT",
+      "year": "2025",
+      "createdAt": "2025-09-01T00:00:00Z",
+      "url": "https://github.com/Masud744/IoT-Based-Home-Automation-and-Energy-Monitoring-System",
+      "liveUrl": "https://smart-home-masud.netlify.app",
+      "description": "Multi-node ESP32 smart home ecosystem for multi-room appliance switching, ambient environmental sensing, and energy tracking with Firebase Realtime Database telemetry.",
+      "primaryLanguage": {
+        "name": "C++",
+        "color": "#f34b7d"
+      },
+      "languages": [
+        {
+          "name": "C++",
+          "iconifyClass": "logos:c-plusplus"
+        },
+        {
+          "name": "ESP32",
+          "iconifyClass": "simple-icons:espressif"
+        },
+        {
+          "name": "Firebase",
+          "iconifyClass": "logos:firebase"
+        }
+      ],
+      "imageUrl": "/project_images/IoT-Based-Home-Automation-and-Energy-Monitoring-System.jpg"
     },
     {
       "id": "nid-secureguard",
@@ -65,6 +227,70 @@
       "imageUrl": "/project_images/nid-secureguard.png"
     },
     {
+      "id": "esp32-ota",
+      "name": "ESP32 GitHub OTA & Rollback",
+      "category": "IoT",
+      "categoryBadge": "FAIL-SAFE FIRMWARE",
+      "year": "2026",
+      "createdAt": "2026-06-15T00:00:00Z",
+      "url": "https://github.com/Masud744/esp32-smartprov-github-ota",
+      "liveUrl": "https://github.com/Masud744/esp32-smartprov-github-ota",
+      "description": "ESP32 weather node framework featuring automated GitHub Releases OTA updates over HTTPS, NVS boot validation, and automatic rollback across 10+ physical ESP32 nodes.",
+      "primaryLanguage": {
+        "name": "C++",
+        "color": "#f34b7d"
+      },
+      "languages": [
+        {
+          "name": "C++",
+          "iconifyClass": "logos:c-plusplus"
+        },
+        {
+          "name": "ESP32",
+          "iconifyClass": "simple-icons:espressif"
+        },
+        {
+          "name": "GitHub Actions",
+          "iconifyClass": "logos:github-actions"
+        }
+      ],
+      "imageUrl": "/project_images/esp32-smartprov-github-ota.png"
+    },
+    {
+      "id": "respiguard",
+      "name": "RespiGuard",
+      "category": "ML",
+      "categoryBadge": "EDGE AI & HEALTHCARE",
+      "year": "2026",
+      "createdAt": "2026-05-01T00:00:00Z",
+      "url": "https://github.com/Masud744/RespiGuard",
+      "liveUrl": "https://respiguard-fvh9.onrender.com/",
+      "description": "Cyber-physical healthcare platform coupling ESP32 FreeRTOS environmental particulate sensing (PMS5003, MQ-135, DHT22) with outdoor meteorology and TreeSHAP waterfall explainability for asthma triage.",
+      "primaryLanguage": {
+        "name": "Python",
+        "color": "#3572A5"
+      },
+      "languages": [
+        {
+          "name": "Python",
+          "iconifyClass": "logos:python"
+        },
+        {
+          "name": "FreeRTOS",
+          "iconifyClass": "simple-icons:freertos"
+        },
+        {
+          "name": "React",
+          "iconifyClass": "logos:react"
+        },
+        {
+          "name": "FastAPI",
+          "iconifyClass": "logos:fastapi"
+        }
+      ],
+      "imageUrl": "/project_images/RespiGuard.jpeg"
+    },
+    {
       "id": "astrobox-smart-classroom",
       "name": "FastRobox Smart Classroom",
       "category": "IoT",
@@ -98,15 +324,15 @@
       ]
     },
     {
-      "id": "lab-report-lagbe",
-      "name": "Lab Report Lagbe?",
-      "category": "Web",
-      "categoryBadge": "AI & LATEX WORKSPACE",
+      "id": "oncoscan-ai",
+      "name": "OncoScan AI",
+      "category": "ML",
+      "categoryBadge": "MEDICAL DEEP LEARNING",
       "year": "2026",
-      "createdAt": "2026-11-16T00:00:00Z",
-      "url": "https://github.com/Masud744/Lab-Report-Lagbe",
-      "liveUrl": "https://lab-report-lagbe.onrender.com",
-      "description": "AI-powered academic lab report workspace built with FastAPI, Groq LLM, Firebase Auth and Firestore, Docker, and sandboxed TeX Live (pdflatex) to convert code and lab sheets into PDFs and Overleaf bundles.",
+      "createdAt": "2026-03-25T00:00:00Z",
+      "url": "https://github.com/Masud744/oncoscan-ai",
+      "liveUrl": "https://oncoscan-ai.netlify.app/",
+      "description": "Explainable medical AI web platform classifying brain MRI scans into 4 pathology classes using deep CNN (>90% accuracy), Grad-CAM visual heatmaps, and 4x ONNX Runtime inference acceleration.",
       "primaryLanguage": {
         "name": "Python",
         "color": "#3572A5"
@@ -117,19 +343,75 @@
           "iconifyClass": "logos:python"
         },
         {
+          "name": "TensorFlow",
+          "iconifyClass": "logos:tensorflow"
+        },
+        {
+          "name": "ONNX",
+          "iconifyClass": "logos:onnx"
+        }
+      ],
+      "imageUrl": "/project_images/oncoscan-ai.png"
+    },
+    {
+      "id": "smart-pond-xai",
+      "name": "Smart Pond XAI",
+      "category": "Robotics",
+      "categoryBadge": "AUTONOMOUS ROBOTICS",
+      "year": "2026",
+      "createdAt": "2026-05-20T00:00:00Z",
+      "url": "https://github.com/Masud744/smart-pond-xai",
+      "liveUrl": "https://smart-pond-xai1.vercel.app/",
+      "description": "Autonomous IoT catamaran smart boat for precision aquaculture featuring dual-controller Arduino Mega & ESP32 architecture, twin DC motor propulsion, SX1278 LoRa telemetry, and 85.26% accurate fish suitability AI.",
+      "primaryLanguage": {
+        "name": "C++",
+        "color": "#f34b7d"
+      },
+      "languages": [
+        {
+          "name": "C++",
+          "iconifyClass": "logos:c-plusplus"
+        },
+        {
+          "name": "LoRa",
+          "iconifyClass": "simple-icons:semtech"
+        },
+        {
           "name": "FastAPI",
           "iconifyClass": "logos:fastapi"
         },
         {
-          "name": "Firebase",
-          "iconifyClass": "logos:firebase"
-        },
-        {
-          "name": "Docker",
-          "iconifyClass": "logos:docker-icon"
+          "name": "React",
+          "iconifyClass": "logos:react"
         }
       ],
-      "imageUrl": "/project_images/lab-report-lagbe.png"
+      "imageUrl": "/project_images/smart-pond-xai.jpeg"
+    },
+    {
+      "id": "linkedin-n8n",
+      "name": "LinkedIn AI Content Automation",
+      "category": "Automation",
+      "categoryBadge": "11-STAR N8N SYSTEM",
+      "year": "2026",
+      "createdAt": "2026-02-05T00:00:00Z",
+      "url": "https://github.com/Masud744/linkedin-content-automation-n8n",
+      "liveUrl": "https://github.com/Masud744/linkedin-content-automation-n8n",
+      "description": "End-to-end LinkedIn automation workflow built in n8n. Generates AI topics, captions, images, and schedules publications, reducing manual content creation effort by 80%.",
+      "primaryLanguage": {
+        "name": "JavaScript",
+        "color": "#f1e05a"
+      },
+      "languages": [
+        {
+          "name": "n8n",
+          "iconifyClass": "logos:n8n"
+        },
+        {
+          "name": "AI / LLM",
+          "iconifyClass": "logos:openai-icon"
+        }
+      ],
+      "imageUrl": "/project_images/linkedin-content-automation-n8n.png"
     },
     {
       "id": "faceless-shorts-engine",
@@ -192,202 +474,6 @@
       "imageUrl": "/project_images/asciiwave.jpg"
     },
     {
-      "id": "smartprov",
-      "name": "SmartProv (v3.0.2)",
-      "category": "IoT",
-      "categoryBadge": "EMBEDDED FIRMWARE",
-      "year": "2026",
-      "createdAt": "2026-04-16T00:00:00Z",
-      "url": "https://github.com/Masud744/SmartProv",
-      "liveUrl": "https://docs.arduino.cc/libraries/smartprov/",
-      "description": "Official Arduino Library for captive-portal Wi-Fi provisioning on the ESP32 family (S2, S3, C2, C3, C6) and ESP8266. Non-blocking state machine, PROGMEM streaming (~16 KB RAM saved), fallback across up to 3 saved networks, onWrongPassword callback, NVS/EEPROM persistence, and 150 ms debounced hardware reset.",
-      "primaryLanguage": {
-        "name": "C++",
-        "color": "#f34b7d"
-      },
-      "languages": [
-        {
-          "name": "C++",
-          "iconifyClass": "logos:c-plusplus"
-        },
-        {
-          "name": "Arduino",
-          "iconifyClass": "logos:arduino"
-        },
-        {
-          "name": "ESP32",
-          "iconifyClass": "simple-icons:espressif"
-        }
-      ],
-      "imageUrl": "/project_images/SmartProv.jpeg"
-    },
-    {
-      "id": "respiguard",
-      "name": "RespiGuard",
-      "category": "ML",
-      "categoryBadge": "EDGE AI & HEALTHCARE",
-      "year": "2026",
-      "createdAt": "2026-05-01T00:00:00Z",
-      "url": "https://github.com/Masud744/RespiGuard",
-      "liveUrl": "https://respiguard-fvh9.onrender.com/",
-      "description": "Cyber-physical healthcare platform coupling ESP32 FreeRTOS environmental particulate sensing (PMS5003, MQ-135, DHT22) with outdoor meteorology and TreeSHAP waterfall explainability for asthma triage.",
-      "primaryLanguage": {
-        "name": "Python",
-        "color": "#3572A5"
-      },
-      "languages": [
-        {
-          "name": "Python",
-          "iconifyClass": "logos:python"
-        },
-        {
-          "name": "FreeRTOS",
-          "iconifyClass": "simple-icons:freertos"
-        },
-        {
-          "name": "React",
-          "iconifyClass": "logos:react"
-        },
-        {
-          "name": "FastAPI",
-          "iconifyClass": "logos:fastapi"
-        }
-      ],
-      "imageUrl": "/project_images/RespiGuard.jpeg"
-    },
-    {
-      "id": "solar-aware-hems",
-      "name": "Smart Solar-Grid Energy Manager",
-      "category": "IoT",
-      "categoryBadge": "CLEANTECH & XAI",
-      "year": "2026",
-      "createdAt": "2026-01-15T00:00:00Z",
-      "url": "https://github.com/Masud744/solar-aware-hems",
-      "liveUrl": "https://solar-aware-hems.vercel.app",
-      "description": "4-channel, 8-relay dual-core ESP32 micro-subpanel for On-Grid, Off-Grid, and Hybrid solar setups. Features 1.5-2.0 kHz True-RMS AC sampling, 300 ms break-before-make interlocks, manual override switches, XGBoost solar/load forecasting (R2 ~0.95 / 0.59), TreeSHAP explanations, and BERC tariff BDT savings.",
-      "primaryLanguage": {
-        "name": "Python",
-        "color": "#3572A5"
-      },
-      "languages": [
-        {
-          "name": "Python",
-          "iconifyClass": "logos:python"
-        },
-        {
-          "name": "ESP32",
-          "iconifyClass": "simple-icons:espressif"
-        },
-        {
-          "name": "FastAPI",
-          "iconifyClass": "logos:fastapi"
-        },
-        {
-          "name": "Vercel",
-          "iconifyClass": "logos:vercel-icon"
-        }
-      ],
-      "imageUrl": "/project_images/solar-aware-hems.jpeg"
-    },
-    {
-      "id": "smart-pond-xai",
-      "name": "Smart Pond XAI",
-      "category": "Robotics",
-      "categoryBadge": "AUTONOMOUS ROBOTICS",
-      "year": "2026",
-      "createdAt": "2026-05-20T00:00:00Z",
-      "url": "https://github.com/Masud744/smart-pond-xai",
-      "liveUrl": "https://smart-pond-xai1.vercel.app/",
-      "description": "Autonomous IoT catamaran smart boat for precision aquaculture featuring dual-controller Arduino Mega & ESP32 architecture, twin DC motor propulsion, SX1278 LoRa telemetry, and 85.26% accurate fish suitability AI.",
-      "primaryLanguage": {
-        "name": "C++",
-        "color": "#f34b7d"
-      },
-      "languages": [
-        {
-          "name": "C++",
-          "iconifyClass": "logos:c-plusplus"
-        },
-        {
-          "name": "LoRa",
-          "iconifyClass": "simple-icons:semtech"
-        },
-        {
-          "name": "FastAPI",
-          "iconifyClass": "logos:fastapi"
-        },
-        {
-          "name": "React",
-          "iconifyClass": "logos:react"
-        }
-      ],
-      "imageUrl": "/project_images/smart-pond-xai.jpeg"
-    },
-    {
-      "id": "proctorai",
-      "name": "ProctorAI",
-      "category": "ML",
-      "categoryBadge": "COMPUTER VISION",
-      "year": "2026",
-      "createdAt": "2026-04-01T00:00:00Z",
-      "url": "https://github.com/Masud744/ProctorAI",
-      "liveUrl": "https://ai-classroom-exam-monitoring.netlify.app",
-      "description": "Real-time dual-thread CV proctoring platform with canonical 3D solvePnP head pose (BIWI error 29.15 to 11.21 deg, 12.94 ms e2e), async 320 px YOLOv8n phone detection (90.9% precision) at 59.6 FPS, Linear SHAP temporal fusion (DAiSEE 0.787 AUROC), JWT RBAC, and zero-PII HMAC telemetry.",
-      "primaryLanguage": {
-        "name": "Python",
-        "color": "#3572A5"
-      },
-      "languages": [
-        {
-          "name": "Python",
-          "iconifyClass": "logos:python"
-        },
-        {
-          "name": "OpenCV",
-          "iconifyClass": "logos:opencv"
-        },
-        {
-          "name": "YOLOv8",
-          "iconifyClass": "simple-icons:ultralytics"
-        },
-        {
-          "name": "Supabase",
-          "iconifyClass": "logos:supabase-icon"
-        }
-      ],
-      "imageUrl": "/project_images/ProctorAI.png"
-    },
-    {
-      "id": "oncoscan-ai",
-      "name": "OncoScan AI",
-      "category": "ML",
-      "categoryBadge": "MEDICAL DEEP LEARNING",
-      "year": "2026",
-      "createdAt": "2026-03-25T00:00:00Z",
-      "url": "https://github.com/Masud744/oncoscan-ai",
-      "liveUrl": "https://oncoscan-ai.netlify.app/",
-      "description": "Explainable medical AI web platform classifying brain MRI scans into 4 pathology classes using deep CNN (>90% accuracy), Grad-CAM visual heatmaps, and 4x ONNX Runtime inference acceleration.",
-      "primaryLanguage": {
-        "name": "Python",
-        "color": "#3572A5"
-      },
-      "languages": [
-        {
-          "name": "Python",
-          "iconifyClass": "logos:python"
-        },
-        {
-          "name": "TensorFlow",
-          "iconifyClass": "logos:tensorflow"
-        },
-        {
-          "name": "ONNX",
-          "iconifyClass": "logos:onnx"
-        }
-      ],
-      "imageUrl": "/project_images/oncoscan-ai.png"
-    },
-    {
       "id": "sentinel-grid",
       "name": "Sentinel Grid",
       "category": "IoT",
@@ -446,36 +532,6 @@
         }
       ],
       "imageUrl": "/project_images/human-following-robot-arduino.jpg"
-    },
-    {
-      "id": "esp32-ota",
-      "name": "ESP32 GitHub OTA & Rollback",
-      "category": "IoT",
-      "categoryBadge": "FAIL-SAFE FIRMWARE",
-      "year": "2026",
-      "createdAt": "2026-06-15T00:00:00Z",
-      "url": "https://github.com/Masud744/esp32-smartprov-github-ota",
-      "liveUrl": "https://github.com/Masud744/esp32-smartprov-github-ota",
-      "description": "ESP32 weather node framework featuring automated GitHub Releases OTA updates over HTTPS, NVS boot validation, and automatic rollback across 10+ physical ESP32 nodes.",
-      "primaryLanguage": {
-        "name": "C++",
-        "color": "#f34b7d"
-      },
-      "languages": [
-        {
-          "name": "C++",
-          "iconifyClass": "logos:c-plusplus"
-        },
-        {
-          "name": "ESP32",
-          "iconifyClass": "simple-icons:espressif"
-        },
-        {
-          "name": "GitHub Actions",
-          "iconifyClass": "logos:github-actions"
-        }
-      ],
-      "imageUrl": "/project_images/esp32-smartprov-github-ota.png"
     },
     {
       "id": "rtos-scheduling",
@@ -714,36 +770,6 @@
       "imageUrl": "/project_images/facemask-ar-filter.png"
     },
     {
-      "id": "home-automation-fw",
-      "name": "IoT Home Energy Ecosystem",
-      "category": "IoT",
-      "categoryBadge": "SMART HOME IOT",
-      "year": "2025",
-      "createdAt": "2025-09-01T00:00:00Z",
-      "url": "https://github.com/Masud744/IoT-Based-Home-Automation-and-Energy-Monitoring-System",
-      "liveUrl": "https://smart-home-masud.netlify.app",
-      "description": "Multi-node ESP32 smart home ecosystem for multi-room appliance switching, ambient environmental sensing, and energy tracking with Firebase Realtime Database telemetry.",
-      "primaryLanguage": {
-        "name": "C++",
-        "color": "#f34b7d"
-      },
-      "languages": [
-        {
-          "name": "C++",
-          "iconifyClass": "logos:c-plusplus"
-        },
-        {
-          "name": "ESP32",
-          "iconifyClass": "simple-icons:espressif"
-        },
-        {
-          "name": "Firebase",
-          "iconifyClass": "logos:firebase"
-        }
-      ],
-      "imageUrl": "/project_images/IoT-Based-Home-Automation-and-Energy-Monitoring-System.jpg"
-    },
-    {
       "id": "fire-alarm",
       "name": "Fire Detection & Alarm System",
       "category": "IoT",
@@ -914,7 +940,7 @@
     {
       "id": "internradar",
       "name": "InternRadar",
-      "category": "Software",
+      "category": "Web",
       "categoryBadge": "OPPORTUNITY AGGREGATOR",
       "year": "2026",
       "createdAt": "2026-05-15T00:00:00Z",
@@ -940,32 +966,6 @@
         }
       ],
       "imageUrl": "/project_images/InternRader.png"
-    },
-    {
-      "id": "linkedin-n8n",
-      "name": "LinkedIn AI Content Automation",
-      "category": "Automation",
-      "categoryBadge": "11-STAR N8N SYSTEM",
-      "year": "2026",
-      "createdAt": "2026-02-05T00:00:00Z",
-      "url": "https://github.com/Masud744/linkedin-content-automation-n8n",
-      "liveUrl": "https://github.com/Masud744/linkedin-content-automation-n8n",
-      "description": "End-to-end LinkedIn automation workflow built in n8n. Generates AI topics, captions, images, and schedules publications, reducing manual content creation effort by 80%.",
-      "primaryLanguage": {
-        "name": "JavaScript",
-        "color": "#f1e05a"
-      },
-      "languages": [
-        {
-          "name": "n8n",
-          "iconifyClass": "logos:n8n"
-        },
-        {
-          "name": "AI / LLM",
-          "iconifyClass": "logos:openai-icon"
-        }
-      ],
-      "imageUrl": "/project_images/linkedin-content-automation-n8n.png"
     },
     {
       "id": "linkedin-scraper",
@@ -1332,32 +1332,6 @@
       "imageUrl": null
     },
     {
-      "id": "library-reg",
-      "name": "Arduino Registry Index",
-      "category": "IoT",
-      "categoryBadge": "GLOBAL INDEX",
-      "year": "2026",
-      "createdAt": "2026-04-05T00:00:00Z",
-      "url": "https://github.com/Masud744/library-registry",
-      "liveUrl": "https://github.com/arduino/library-registry",
-      "description": "Official metadata registry deployment that indexed SmartProv into the global Arduino Library Manager database for worldwide developers.",
-      "primaryLanguage": {
-        "name": "JSON",
-        "color": "#292929"
-      },
-      "languages": [
-        {
-          "name": "Arduino",
-          "iconifyClass": "logos:arduino"
-        },
-        {
-          "name": "Git",
-          "iconifyClass": "logos:git-icon"
-        }
-      ],
-      "imageUrl": null
-    },
-    {
       "id": "aiml-lab",
       "name": "AI-ML Laboratory Codebase",
       "category": "ML",
@@ -1434,32 +1408,6 @@
         }
       ],
       "imageUrl": null
-    },
-    {
-      "id": "smart-pond-base",
-      "name": "Smart Pond Firmware Probe",
-      "category": "IoT",
-      "categoryBadge": "AQUACULTURE PROBE",
-      "year": "2025",
-      "createdAt": "2025-05-10T00:00:00Z",
-      "url": "https://github.com/Masud744/smart-pond",
-      "liveUrl": "https://github.com/Masud744/smart-pond",
-      "description": "Foundational telemetry probe firmware for aquaculture water quality tracking, reading analog pH and DS18B20 1-wire digital temperature sensors.",
-      "primaryLanguage": {
-        "name": "C++",
-        "color": "#f34b7d"
-      },
-      "languages": [
-        {
-          "name": "Arduino",
-          "iconifyClass": "logos:arduino"
-        },
-        {
-          "name": "C++",
-          "iconifyClass": "logos:c-plusplus"
-        }
-      ],
-      "imageUrl": "/project_images/smart-pond-xai.jpeg"
     }
   ]
 }
