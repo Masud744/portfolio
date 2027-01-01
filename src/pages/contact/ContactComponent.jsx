@@ -31,7 +31,7 @@ class Contact extends Component {
             <div className="contact-heading-div">
               <div className="contact-heading-img-div">
                 <img
-                  src={getImage(ContactData["profile_image_path"]) || getImage("animated_ashutosh.png")}
+                  src={getImage(ContactData["profile_image_path"]) || getImage("masud_vector_portrait.png")}
                   alt=""
                 />
               </div>

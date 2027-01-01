@@ -31,7 +31,7 @@ export default function ProjectVisualMockup({ project }) {
         <div className="smartprov-modal">
           <div className="smartprov-header">
             <FiWifi style={{ color: "#00979D" }} />
-            <span>SmartProv Setup v2.1.3</span>
+            <span>SmartProv Setup v3.0.2</span>
           </div>
           <div className="smartprov-field">
             <span className="field-label">SSID:</span>

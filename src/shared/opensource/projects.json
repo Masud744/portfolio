@@ -1,15 +1,79 @@
 {
   "data": [
     {
+      "id": "esp32-dc-ups",
+      "name": "ESP32 DC UPS",
+      "category": "IoT",
+      "categoryBadge": "PCB & POWER-PATH",
+      "year": "2026",
+      "createdAt": "2026-11-25T00:00:00Z",
+      "url": "https://github.com/Masud744/esp32-dc-ups",
+      "liveUrl": "https://github.com/Masud744/esp32-dc-ups",
+      "description": "2-layer KiCad 10 FR4 PCB (105x70 mm) for 6.5-24 V DC input with 1N5822 reverse-polarity protection, isolated TP4056 + DW01A 1S Li-ion charging, P-MOSFET and MBR460CT power-path, and regulated 5 V (2 A) and 3.3 V (800 mA) rails. 0 DRC violations, 0 ERC errors, and <0.1 ms simulated cutover.",
+      "primaryLanguage": {
+        "name": "KiCad",
+        "color": "#314CB0"
+      },
+      "languages": [
+        {
+          "name": "KiCad",
+          "iconifyClass": "simple-icons:kicad"
+        },
+        {
+          "name": "LTspice",
+          "iconifyClass": "mdi:sine-wave"
+        },
+        {
+          "name": "ESP32",
+          "iconifyClass": "simple-icons:espressif"
+        }
+      ],
+      "imageUrl": "/project_images/esp32-dc-ups.png"
+    },
+    {
+      "id": "nid-secureguard",
+      "name": "NID SecureGuard",
+      "category": "IoT",
+      "categoryBadge": "CYBER-PHYSICAL SECURITY",
+      "year": "2026",
+      "createdAt": "2026-11-18T00:00:00Z",
+      "url": "https://github.com/Masud744/NID-SecureGuard",
+      "liveUrl": "https://nid-secureguard-dashboard.onrender.com",
+      "description": "Dual-biometric verification platform coupling ESP32-S3 (FreeRTOS, OV2640 DMA, Grow R307S fingerprint sensor) with FastAPI, OpenCV LBPH face recognition, AES-256-GCM encryption at rest, hardware HMAC-SHA256 telemetry, and a tamper-evident Supabase audit ledger.",
+      "primaryLanguage": {
+        "name": "TypeScript",
+        "color": "#3178C6"
+      },
+      "languages": [
+        {
+          "name": "ESP32-S3",
+          "iconifyClass": "simple-icons:espressif"
+        },
+        {
+          "name": "FastAPI",
+          "iconifyClass": "logos:fastapi"
+        },
+        {
+          "name": "OpenCV",
+          "iconifyClass": "logos:opencv"
+        },
+        {
+          "name": "Supabase",
+          "iconifyClass": "logos:supabase-icon"
+        }
+      ],
+      "imageUrl": "/project_images/nid-secureguard.png"
+    },
+    {
       "id": "smartprov",
-      "name": "SmartProv (v2.1.3)",
+      "name": "SmartProv (v3.0.2)",
       "category": "IoT",
       "categoryBadge": "EMBEDDED FIRMWARE",
       "year": "2026",
-      "createdAt": "2026-04-01T00:00:00Z",
+      "createdAt": "2026-04-16T00:00:00Z",
       "url": "https://github.com/Masud744/SmartProv",
-      "liveUrl": "https://www.arduino.cc/reference/en/libraries/smartprov/",
-      "description": "Official Arduino Library for captive-portal Wi-Fi provisioning on ESP32/ESP8266 MCUs. Features encrypted NVS flash persistence, CRC integrity checks, multi-network fallback, and zero hardcoded credentials.",
+      "liveUrl": "https://docs.arduino.cc/libraries/smartprov/",
+      "description": "Official Arduino Library for captive-portal Wi-Fi provisioning on the ESP32 family (S2, S3, C2, C3, C6) and ESP8266. Non-blocking state machine, PROGMEM streaming (~16 KB RAM saved), fallback across up to 3 saved networks, onWrongPassword callback, NVS/EEPROM persistence, and 150 ms debounced hardware reset.",
       "primaryLanguage": {
         "name": "C++",
         "color": "#f34b7d"
@@ -39,7 +103,7 @@
       "createdAt": "2026-05-01T00:00:00Z",
       "url": "https://github.com/Masud744/RespiGuard",
       "liveUrl": "https://respiguard-fvh9.onrender.com/",
-      "description": "Intelligent cyber-physical healthcare platform coupling ESP32 FreeRTOS environmental particulate sensing (PMS5003, MQ-135) with outdoor meteorology and TreeSHAP waterfall explainability for asthma triage.",
+      "description": "Cyber-physical healthcare platform coupling ESP32 FreeRTOS environmental particulate sensing (PMS5003, MQ-135, DHT22) with outdoor meteorology and TreeSHAP waterfall explainability for asthma triage.",
       "primaryLanguage": {
         "name": "Python",
         "color": "#3572A5"
@@ -66,14 +130,14 @@
     },
     {
       "id": "solar-aware-hems",
-      "name": "Solar-Aware HEMS",
+      "name": "Smart Solar-Grid Energy Manager",
       "category": "IoT",
       "categoryBadge": "CLEANTECH & XAI",
       "year": "2026",
       "createdAt": "2026-01-15T00:00:00Z",
       "url": "https://github.com/Masud744/solar-aware-hems",
       "liveUrl": "https://solar-aware-hems.vercel.app",
-      "description": "Risk-aware Smart Home Energy Management System with ML solar/load forecasting, empirical uncertainty safety margins, TreeSHAP feature attribution, and ESP32 8-channel relay hardware control.",
+      "description": "4-channel, 8-relay dual-core ESP32 micro-subpanel for On-Grid, Off-Grid, and Hybrid solar setups. Features 1.5-2.0 kHz True-RMS AC sampling, 300 ms break-before-make interlocks, manual override switches, XGBoost solar/load forecasting (R2 ~0.95 / 0.59), TreeSHAP explanations, and BERC tariff BDT savings.",
       "primaryLanguage": {
         "name": "Python",
         "color": "#3572A5"
@@ -138,10 +202,10 @@
       "category": "ML",
       "categoryBadge": "COMPUTER VISION",
       "year": "2026",
-      "createdAt": "2026-03-10T00:00:00Z",
+      "createdAt": "2026-04-01T00:00:00Z",
       "url": "https://github.com/Masud744/ProctorAI",
       "liveUrl": "https://ai-classroom-exam-monitoring.netlify.app",
-      "description": "Full-stack AI proctoring system using MediaPipe Face Mesh (468 landmarks) and YOLOv8 for real-time head pose estimation, phone detection, and gaze tracking at 30-60 FPS. Field-tested with 35+ students.",
+      "description": "Real-time dual-thread CV proctoring platform with canonical 3D solvePnP head pose (BIWI error 29.15 to 11.21 deg, 12.94 ms e2e), async 320 px YOLOv8n phone detection (90.9% precision) at 59.6 FPS, Linear SHAP temporal fusion (DAiSEE 0.787 AUROC), JWT RBAC, and zero-PII HMAC telemetry.",
       "primaryLanguage": {
         "name": "Python",
         "color": "#3572A5"
@@ -265,7 +329,7 @@
       "createdAt": "2026-06-15T00:00:00Z",
       "url": "https://github.com/Masud744/esp32-smartprov-github-ota",
       "liveUrl": "https://github.com/Masud744/esp32-smartprov-github-ota",
-      "description": "Industrial-grade ESP32 weather node framework featuring automated GitHub Releases OTA updates over HTTPS, encrypted NVS boot validation, and automated rollback across 15+ physical nodes.",
+      "description": "ESP32 weather node framework featuring automated GitHub Releases OTA updates over HTTPS, NVS boot validation, and automatic rollback across 10+ physical ESP32 nodes.",
       "primaryLanguage": {
         "name": "C++",
         "color": "#f34b7d"

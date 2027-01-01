@@ -9,11 +9,11 @@ export const settings = {
 export const seo = {
   title: "Shahriar Alom Masud | Embedded Systems & Edge AI Engineer",
   description:
-    "Official Arduino Library Manager Package Author for SmartProv (v2.1.3). Undergraduate in IoT & Robotics Engineering at UFTB. Bare-metal firmware, FreeRTOS, and real-time computer vision inference.",
+    "Arduino Library Manager maintainer for SmartProv (v3.0.2). Undergraduate in IoT and Robotics Engineering at UFTB. Embedded firmware, FreeRTOS, KiCad PCB design, and edge AI.",
   og: {
     title: "Shahriar Alom Masud Portfolio",
     type: "website",
-    url: "https://github.com/Masud744/portfolio",
+    url: "https://masud-hj9g.onrender.com/",
   },
 };
 
@@ -21,17 +21,10 @@ export const seo = {
 export const greeting = {
   title: "Shahriar Alom Masud",
   logo_name: "Shahriar Alom Masud",
-  nickname: "Embedded & Edge AI",
+  nickname: "Embedded Software & IoT Engineer",
   subTitle: [
-    "I’m an embedded software engineer focused on microcontroller firmware, real-time systems, and hardware-software integration. I work primarily with C and C++, building modular firmware, developing reliable sensor interfaces, and implementing FreeRTOS-based task architectures and secure OTA updates.",
-    "I also work on edge AI and computer vision, with a focus on deploying machine learning models directly on embedded hardware. I optimize on-device inference for low latency and minimal memory overhead, while building reliable telemetry pipelines that connect physical devices with cloud systems.",
-  ],
-  taglines: [
-    "Embedded Systems Engineer",
-    "Edge AI Researcher",
-    "Robotics Engineer",
-    "IoT Systems Engineer",
-    "Firmware Developer",
+    "I build embedded systems and IoT products from microcontroller firmware and KiCad PCB design to FastAPI cloud backends. My work covers C, C++, FreeRTOS, OTA updates, MQTT over TLS, and edge AI.",
+    "I maintain the SmartProv Wi-Fi library on the Arduino Library Manager and develop solar-powered sensor nodes for a UGC-funded research project.",
   ],
   resumeLink: "/assets/Shahriar_Alom_Masud_IoT_Resume.pdf",
   portfolio_repository: "https://github.com/Masud744/portfolio",
@@ -104,7 +97,7 @@ export const skills = {
         "⚡ Bare-metal C/C++ firmware, FreeRTOS deterministic task scheduling, and ESP32 dual-core architectures",
         "⚡ Wireless sensor telemetry via LoRa (SX1278), MQTT Mosquitto, and Bluetooth Low Energy (BLE)",
         "⚡ Safe OTA firmware updates with SHA-256 validation, dual boot partition, and automated watchdog rollback",
-        "⚡ Official Arduino Library Manager Package Author for SmartProv (v2.1.3) with encrypted NVS flash persistence",
+        "⚡ Arduino Library Manager package SmartProv (v3.0.2) with NVS and EEPROM persistence, PROGMEM streaming (~16 KB RAM saved), and multi-network fallback",
       ],
       softwareSkills: [
         {
@@ -274,7 +267,7 @@ export const competitiveSites = {
       siteName: "Arduino",
       iconifyClassname: "simple-icons:arduino",
       style: { color: "#00979D" },
-      profileLink: "https://www.arduino.cc/reference/en/libraries/smartprov/",
+      profileLink: "https://docs.arduino.cc/libraries/smartprov/",
     },
     {
       siteName: "LinkedIn",
@@ -329,12 +322,12 @@ export const degrees = {
 export const certifications = {
   certifications: [
     {
-      title: "Official Arduino Library Manager Author (v2.1.3)",
-      subtitle: "Arduino Library Registry • Published 2024",
+      title: "Official Arduino Library Manager Author (v3.0.2)",
+      subtitle: "Arduino Library Registry • Published Apr 2026",
       skills: ["C++ Firmware", "NVS Flash", "SmartProv"],
       logo_path: "arduino_logo.png",
       certificate_link:
-        "https://www.arduino.cc/reference/en/libraries/smartprov/",
+        "https://docs.arduino.cc/libraries/smartprov/",
       alt_name: "Arduino Registry",
       color_code: "#f8fafc",
     },
@@ -508,14 +501,25 @@ export const experience = {
       title: "Engineering & Open Source",
       experiences: [
         {
-          title: "Published Firmware Author — SmartProv (v2.1.3)",
+          title: "Research Assistant (AI and IoT Systems)",
+          company: "University of Frontier Technology, Bangladesh",
+          company_url: "https://uftb.ac.bd",
+          logo_path: "university_logo.png",
+          duration: "Nov 2026 – Present",
+          location: "Kaliakoir, Gazipur, Bangladesh",
+          description:
+            "UGC-Funded Project: \"An AI-IoT Integrated Framework for Medicinal Plant Disease Detection and Environmental Data Monitoring\" (FY 2026–27).\n• Building a solar-powered ESP32-S3 sensor node monitoring 5 parameters (air temperature, humidity, leaf wetness, soil moisture, light) with offline MicroSD logging and MQTT over TLS.\n• Implementing Random Forest and SHAP risk prediction alongside YOLOv8 and Grad-CAM leaf detection, plus a Bengali LLM assistant for organic treatment guidance.\n• Developing the FastAPI backend, Supabase (PostgreSQL) data pipeline, and Flutter app for live monitoring and alerts.",
+          color: "#0ea5e9",
+        },
+        {
+          title: "Open Source Developer — SmartProv (v3.0.2)",
           company: "Official Arduino Library Registry",
           company_url: "https://github.com/Masud744/SmartProv",
           logo_path: "arduino_logo.png",
-          duration: "2024 - PRESENT",
+          duration: "Apr 2026 – Present",
           location: "Open Source / Global",
           description:
-            "Engineered an asynchronous captive portal provisioning engine for ESP32/ESP8266 MCUs. Features encrypted Non-Volatile Storage (NVS) flash persistence, CRC integrity checks, and automated multi-network fallback. Certified and indexed across the official global Arduino Library Manager.",
+            "Captive-portal Wi-Fi provisioning library for the ESP32 family (S2, S3, C2, C3, C6) and ESP8266, published on the official Arduino Library Manager. Built with a non-blocking state machine, PROGMEM response streaming (saves ~16 KB RAM), fallback across up to 3 saved networks, onWrongPassword callback, NVS and EEPROM persistence, 150 ms debounced hardware reset, and ESP-IDF Wi-Fi driver cache flush.",
           color: "#00979D",
         },
       ],
@@ -575,10 +579,10 @@ export const contactPageData = {
 // About Section Data (Engineering Profile)
 export const aboutSection = {
   title: "About Me",
-  subtitle: "Embedded Systems & Edge AI Engineer",
+  subtitle: "Embedded Software & IoT Engineer",
   paragraphs: [
-    "I’m an embedded software engineer focused on microcontroller firmware, real-time systems, and hardware-software integration. I work primarily with C and C++, building modular firmware, developing reliable sensor interfaces, and implementing FreeRTOS-based task architectures and secure OTA updates.",
-    "I also work on edge AI and computer vision, with a focus on deploying machine learning models directly on embedded hardware. I optimize on-device inference for low latency and minimal memory overhead, while building reliable telemetry pipelines that connect physical devices with cloud systems.",
+    "I build embedded systems and IoT products from microcontroller firmware and KiCad PCB design to FastAPI cloud backends. My work covers C, C++, FreeRTOS, OTA updates, MQTT over TLS, and edge AI.",
+    "I maintain the SmartProv Wi-Fi library on the Arduino Library Manager and develop solar-powered sensor nodes for a UGC-funded research project.",
   ],
   pillars: [
     {
@@ -643,7 +647,7 @@ export const activitiesSection = {
     {
       role: "Head of Membership Development",
       organization: "UFTB Robotics Club",
-      duration: "Oct 2025 — Present",
+      duration: "Oct 2025 — Dec 2026",
       location: "UFTB, Gazipur",
       image: "uftb_robotics_club.jpg",
       image_bg: "#ffffff",

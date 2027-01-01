@@ -4,7 +4,6 @@ import Home from "../pages/home/HomeComponent";
 import Splash from "../pages/splash/Splash";
 import Education from "../pages/education/EducationComponent";
 import Experience from "../pages/experience/Experience";
-import Opensource from "../pages/opensource/Opensource";
 import Contact from "../pages/contact/ContactComponent";
 import Projects from "../pages/projects/Projects";
 import AboutComponent from "../pages/about/AboutComponent";
@@ -73,10 +72,6 @@ export default class Main extends Component {
           <Route
             path="/experience"
             element={<Experience theme={theme} />}
-          />
-          <Route
-            path="/opensource"
-            element={<Opensource theme={theme} />}
           />
           <Route
             path="/contact"
