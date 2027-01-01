@@ -6,8 +6,8 @@
   border-radius: 16px;
   padding: 16px;
   box-sizing: border-box;
-  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.04);
-  transition: transform 0.25s ease, box-shadow 0.25s ease, border-color 0.25s ease;
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.05);
+  transition: transform 0.18s ease, border-color 0.18s ease;
   width: 100%;
   max-width: 100%;
   min-width: 0;
@@ -17,9 +17,8 @@
 }
 
 .notable-project-card:hover {
-  transform: translateY(-8px);
+  transform: translateY(-5px);
   border-color: #0a66c2;
-  box-shadow: 0 16px 36px rgba(10, 102, 194, 0.14);
 }
 
 .project-card-visual-wrapper {

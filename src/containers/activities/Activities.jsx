@@ -16,13 +16,14 @@ export default function Activities(props) {
 
   return (
     <div className="activities-main" id="activities">
-      <Fade bottom duration={2000} distance="40px">
+      <Fade bottom duration={450} distance="20px">
         <div className="activities-heading-div">
           <div className="activities-heading-img-div">
             <img
               src={developerActivity}
               alt="Activities and Leadership"
               className="activities-hero-img"
+              decoding="async"
             />
           </div>
           <div className="activities-heading-text-div">
@@ -43,8 +44,9 @@ export default function Activities(props) {
             </p>
           </div>
         </div>
+      </Fade>
 
-        {/* Competitions & Achievements */}
+      {/* Competitions & Achievements */}
         {activitiesSection.competitions?.length > 0 && (
           <section className="activities-subsection">
             <div className="activities-section-header">
@@ -80,6 +82,7 @@ export default function Activities(props) {
                             alt={comp.role}
                             className="activity-card-img fit-contain-padded"
                             loading="lazy"
+                            decoding="async"
                           />
                           <div className="activity-media-hover-overlay">
                             <span>View Image ↗</span>
@@ -158,6 +161,7 @@ export default function Activities(props) {
                             act.image_fit === "cover" ? "fit-cover" : "fit-contain"
                           }`}
                           loading="lazy"
+                          decoding="async"
                         />
                         <div className="activity-media-hover-overlay">
                           <span>View Image ↗</span>
@@ -236,6 +240,7 @@ export default function Activities(props) {
                                 : "fit-contain"
                             }`}
                             loading="lazy"
+                            decoding="async"
                           />
                           <div className="activity-media-hover-overlay">
                             <span>View Image ↗</span>
@@ -297,6 +302,7 @@ export default function Activities(props) {
                                 : "fit-cover-center"
                             }`}
                             loading="lazy"
+                            decoding="async"
                           />
                           <div className="activity-media-hover-overlay">
                             <span>View Photo ↗</span>
@@ -354,6 +360,7 @@ export default function Activities(props) {
                             alt={club.title}
                             className="activity-card-img fit-contain"
                             loading="lazy"
+                            decoding="async"
                           />
                           <div className="activity-media-hover-overlay">
                             <span>View Image ↗</span>
@@ -384,7 +391,6 @@ export default function Activities(props) {
             </div>
           )}
         </section>
-      </Fade>
     </div>
   );
 }

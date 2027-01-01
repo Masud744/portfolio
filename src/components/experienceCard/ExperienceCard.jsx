@@ -14,12 +14,14 @@ class ExperienceCard extends Component {
         className="experience-list-item"
         style={{ marginTop: index === 0 ? 30 : 50 }}
       >
-        <Fade left duration={2000} distance="40px">
+        <Fade left duration={400} distance="18px">
           <div className="experience-card-logo-div">
             <img
               className="experience-card-logo"
               src={getImage(experience["logo_path"])}
               alt=""
+              loading="lazy"
+              decoding="async"
             />
           </div>
         </Fade>
@@ -46,7 +48,7 @@ class ExperienceCard extends Component {
             />
           )}
         </div>
-        <Fade right duration={2000} distance="40px">
+        <Fade right duration={400} distance="18px">
           <div style={{ display: "flex", flexDirection: "row", alignItems: "center", width: "100%" }}>
             <div
               className="arrow-left"

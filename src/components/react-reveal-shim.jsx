@@ -62,12 +62,17 @@ export function Fade({
   else if (top) animName = "rRevealFadeInDown";
   else if (bottom) animName = "rRevealFadeInUp";
 
+  const safeDuration = Math.min(Number(duration) || 450, 450);
+  const parsedDist = parseFloat(distance);
+  const safeDistance =
+    !Number.isNaN(parsedDist) && parsedDist > 20 ? "20px" : distance;
+
   const animStyle = isVisible
     ? animDone
       ? { ...style }
       : {
-          animation: `${animName} ${duration}ms cubic-bezier(0.16, 1, 0.3, 1) ${delay}ms both`,
-          "--reveal-dist": distance,
+          animation: `${animName} ${safeDuration}ms cubic-bezier(0.16, 1, 0.3, 1) ${delay}ms both`,
+          "--reveal-dist": safeDistance,
           willChange: "opacity, transform",
           ...style,
         }

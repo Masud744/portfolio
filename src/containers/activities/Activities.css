@@ -66,18 +66,19 @@
 .activity-card {
   border: 1px solid rgba(0, 28, 85, 0.12);
   border-radius: 14px;
-  box-shadow: 0 4px 14px rgba(0, 28, 85, 0.04);
+  box-shadow: 0 3px 10px rgba(0, 28, 85, 0.05);
   display: flex;
   flex-direction: column;
-  transition: all 0.25s ease;
+  transition: transform 0.18s ease, border-color 0.18s ease;
   overflow: hidden;
   box-sizing: border-box;
+  content-visibility: auto;
+  contain-intrinsic-size: 0 340px;
 }
 
 .activity-card:hover {
   border-color: #2563eb;
-  box-shadow: 0 8px 24px rgba(37, 99, 235, 0.12);
-  transform: translateY(-4px);
+  transform: translateY(-3px);
 }
 
 .activity-card-media-wrap {
@@ -226,7 +227,7 @@
   background: rgba(37, 99, 235, 0.08);
   border: 1px solid rgba(37, 99, 235, 0.25);
   text-decoration: none;
-  transition: all 0.2s ease;
+  transition: background-color 0.18s ease, color 0.18s ease, border-color 0.18s ease;
 }
 
 .activity-banner-link-btn:hover {

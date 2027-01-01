@@ -10,7 +10,7 @@ export default function Greeting(props) {
   const theme = props.theme;
 
   return (
-    <Fade bottom duration={2000} distance="40px">
+    <Fade bottom duration={450} distance="20px">
       <div className="greet-main" id="greeting">
         <div className="greeting-main">
           <div className="greeting-text-div">
@@ -67,13 +67,13 @@ export default function Greeting(props) {
             <img
               alt={greeting.title}
               src={masudPortrait}
+              decoding="async"
               style={{
                 maxWidth: "100%",
                 maxHeight: "520px",
                 objectFit: "contain",
                 display: "block",
                 margin: "0 auto",
-                filter: "drop-shadow(0 15px 35px rgba(0, 0, 0, 0.35))",
               }}
             />
           </div>

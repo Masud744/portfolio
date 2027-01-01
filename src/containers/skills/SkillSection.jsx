@@ -27,6 +27,8 @@ function GetSkillSvg(props) {
       src={avatarSrc}
       alt={avatarAlt}
       className="skills-domain-avatar"
+      loading="lazy"
+      decoding="async"
     />
   );
 }
@@ -163,7 +165,7 @@ export default function SkillSection({ theme }) {
       <div className="skills-domains-list">
         {skills.data.map((skill, index) => (
           <div key={index} className="skills-domain-card" style={{ backgroundColor: theme.body }}>
-            <Fade left duration={900} distance="30px" className="skills-domain-fade-left">
+            <Fade left duration={400} distance="18px" className="skills-domain-fade-left">
               <div className="skills-illustration-col">
                 <GetSkillSvg
                   fileName={skill.fileName}
@@ -173,7 +175,7 @@ export default function SkillSection({ theme }) {
               </div>
             </Fade>
 
-            <Fade right duration={900} distance="30px" className="skills-domain-fade-right">
+            <Fade right duration={400} distance="18px" className="skills-domain-fade-right">
               <div className="skills-content-col">
                 <span className="skills-domain-overline">Core Focus</span>
                 <h2 className="skills-domain-title" style={{ color: theme.text }}>
