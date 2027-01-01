@@ -65,6 +65,133 @@
       "imageUrl": "/project_images/nid-secureguard.png"
     },
     {
+      "id": "astrobox-smart-classroom",
+      "name": "FastRobox Smart Classroom",
+      "category": "IoT",
+      "categoryBadge": "TECHATHON GRAND FINALE",
+      "year": "2026",
+      "createdAt": "2026-11-12T00:00:00Z",
+      "url": "https://github.com/Masud744/astrobox-smart-classroom",
+      "liveUrl": "https://github.com/Masud744/astrobox-smart-classroom",
+      "description": "FastRobox 1.0 Techathon Grand Finale (BUBT) platform on dual-core ESP32-S3-CAM: FreeRTOS telemetry, RC522 RFID door lock with flame-debounce fail-safe relay (NVS persistence), OV2640 MJPEG stream with face detection, anti-replay FastAPI API, Supabase, and React dashboard.",
+      "primaryLanguage": {
+        "name": "C++",
+        "color": "#f34b7d"
+      },
+      "languages": [
+        {
+          "name": "ESP32-S3",
+          "iconifyClass": "simple-icons:espressif"
+        },
+        {
+          "name": "FastAPI",
+          "iconifyClass": "logos:fastapi"
+        },
+        {
+          "name": "Supabase",
+          "iconifyClass": "logos:supabase-icon"
+        },
+        {
+          "name": "React",
+          "iconifyClass": "logos:react"
+        }
+      ]
+    },
+    {
+      "id": "lab-report-lagbe",
+      "name": "Lab Report Lagbe?",
+      "category": "Web",
+      "categoryBadge": "AI & LATEX WORKSPACE",
+      "year": "2026",
+      "createdAt": "2026-11-16T00:00:00Z",
+      "url": "https://github.com/Masud744/Lab-Report-Lagbe",
+      "liveUrl": "https://lab-report-lagbe.onrender.com",
+      "description": "AI-powered academic lab report workspace built with FastAPI, Groq LLM, Firebase Auth and Firestore, Docker, and sandboxed TeX Live (pdflatex) to convert code and lab sheets into PDFs and Overleaf bundles.",
+      "primaryLanguage": {
+        "name": "Python",
+        "color": "#3572A5"
+      },
+      "languages": [
+        {
+          "name": "Python",
+          "iconifyClass": "logos:python"
+        },
+        {
+          "name": "FastAPI",
+          "iconifyClass": "logos:fastapi"
+        },
+        {
+          "name": "Firebase",
+          "iconifyClass": "logos:firebase"
+        },
+        {
+          "name": "Docker",
+          "iconifyClass": "logos:docker-icon"
+        }
+      ],
+      "imageUrl": "/project_images/lab-report-lagbe.png"
+    },
+    {
+      "id": "faceless-shorts-engine",
+      "name": "Faceless Shorts Engine",
+      "category": "Automation",
+      "categoryBadge": "3D VIDEO PIPELINE",
+      "year": "2026",
+      "createdAt": "2026-11-08T00:00:00Z",
+      "url": "https://github.com/Masud744/faceless-shorts-engine",
+      "liveUrl": "https://github.com/Masud744/faceless-shorts-engine",
+      "description": "Automated 3D animated vertical video generator using Node.js, Three.js, Python, Groq AI, Kokoro 82M ONNX, multilingual Edge TTS (including Bengali), Whisper timestamps, FFmpeg, and headless Chrome CDP.",
+      "primaryLanguage": {
+        "name": "JavaScript",
+        "color": "#f1e05a"
+      },
+      "languages": [
+        {
+          "name": "Node.js",
+          "iconifyClass": "logos:nodejs-icon"
+        },
+        {
+          "name": "Three.js",
+          "iconifyClass": "logos:threejs"
+        },
+        {
+          "name": "Python",
+          "iconifyClass": "logos:python"
+        },
+        {
+          "name": "FFmpeg",
+          "iconifyClass": "logos:ffmpeg-icon"
+        }
+      ],
+      "imageUrl": "/project_images/faceless-shorts-engine.jpg"
+    },
+    {
+      "id": "asciiwave",
+      "name": "ASCIIWave",
+      "category": "Software",
+      "categoryBadge": "GRAPHICS ENGINE",
+      "year": "2026",
+      "createdAt": "2026-12-01T00:00:00Z",
+      "url": "https://github.com/Masud744/ASCIIWave",
+      "liveUrl": "https://github.com/Masud744/ASCIIWave",
+      "description": "Real-time animated color ASCII art and atmospheric visual scene engine built with Python, NumPy, Pillow, and Pygame featuring wind wave physics, particles, bloom effects, and MP4 rendering.",
+      "primaryLanguage": {
+        "name": "Python",
+        "color": "#3572A5"
+      },
+      "languages": [
+        {
+          "name": "Python",
+          "iconifyClass": "logos:python"
+        },
+        {
+          "name": "NumPy",
+          "iconifyClass": "logos:numpy"
+        }
+      ],
+      "imageUrl": "/project_images/asciiwave.jpg"
+    },
+    {
       "id": "smartprov",
       "name": "SmartProv (v3.0.2)",
       "category": "IoT",
