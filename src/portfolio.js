@@ -636,7 +636,7 @@ export const activitiesSection = {
   competitions: [
     {
       role: "WORTEC 2027",
-      badge: "Qualified · Upcoming",
+      badge: "Qualified · International",
       duration: "Feb 1, 2027",
       organization: "World Technova STEM TVET Competition · Kuala Lumpur, Malaysia",
       image: "wortec_logo.png",
