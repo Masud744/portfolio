@@ -674,7 +674,7 @@ export const activitiesSection = {
       team: "Team_nullify",
       role: "Team Leader",
       teammates: "Sufian, Rafi, Sajid",
-      image: "brac_logo.png",
+      image: "brac_frugal_logo.png",
       image_bg: "#ffffff",
     },
     {
@@ -688,8 +688,8 @@ export const activitiesSection = {
       team: "UFTB-VORQEN",
       role: "Team Leader",
       teammates: "Shibli, Shihab, Rafi, Sufian",
-      image: "bubt_logo.png",
-      image_bg: "#ffffff",
+      image: "fastrobox_logo.png",
+      image_bg: "#0b1120",
     },
     {
       title: "ImpactX: UFTB Innovation Challenge",
@@ -703,7 +703,7 @@ export const activitiesSection = {
       team: "PLAN B",
       role: "Team Leader",
       teammates: "Shibli, Shihab, Rahat",
-      image: "university_logo.png",
+      image: "uftb_steam_club.jpg",
       image_bg: "#ffffff",
     },
     {
@@ -857,22 +857,37 @@ export const activitiesSection = {
   ],
   memberships: [
     {
-      name: "UFTB AI Community",
       role: "Member",
+      organization: "University of Frontier Technology, Bangladesh",
+      title: "UFTB AI Community",
+      duration: "Member",
       image: "uftb_ai_community.jpg",
       image_bg: "#008a8e",
+      image_fit: "contain",
+      description:
+        "Active member of the UFTB AI Community at University of Frontier Technology, Bangladesh.",
     },
     {
-      name: "UFTB Sports Club",
       role: "Member",
+      organization: "University of Frontier Technology, Bangladesh",
+      title: "UFTB Sports Club",
+      duration: "Member",
       image: "uftb_sports_club.jpg",
       image_bg: "#ffffff",
+      image_fit: "contain",
+      description:
+        "Active member of the UFTB Sports Club at University of Frontier Technology, Bangladesh.",
     },
     {
-      name: "UFTB Math Squad",
       role: "Member",
+      organization: "University of Frontier Technology, Bangladesh",
+      title: "UFTB Math Squad",
+      duration: "Member",
       image: "uftb_math_squad.jpg",
       image_bg: "#ffffff",
+      image_fit: "contain",
+      description:
+        "Active member of the UFTB Math Squad at University of Frontier Technology, Bangladesh.",
     },
   ],
 };

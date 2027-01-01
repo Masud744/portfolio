@@ -389,40 +389,59 @@ export default function Activities(props) {
           )}
 
           {activitiesSection.memberships?.length > 0 && (
-            <div className="memberships-section">
-              <h3 className="memberships-heading" style={{ color: theme.text }}>
-                Club Memberships
-              </h3>
-              <div className="memberships-grid">
-                {activitiesSection.memberships.map((club, idx) => {
-                  const logoSrc = club.image ? getImage(club.image) : null;
-                  return (
-                    <div
-                      key={idx}
-                      className="membership-card"
-                      style={{ backgroundColor: theme.body }}
-                    >
-                      {logoSrc && (
-                        <div
-                          className="membership-logo-box"
-                          style={{ backgroundColor: club.image_bg || "#ffffff" }}
+            <div className="memberships-cards-grid">
+              {activitiesSection.memberships.map((club, idx) => {
+                const logoSrc = club.image ? getImage(club.image) : null;
+                return (
+                  <div
+                    key={idx}
+                    className="activity-card"
+                    style={{ backgroundColor: theme.body }}
+                  >
+                    {logoSrc && (
+                      <div
+                        className="activity-card-media-wrap"
+                        style={{ backgroundColor: club.image_bg || "#ffffff" }}
+                      >
+                        <a
+                          href={logoSrc}
+                          target="_blank"
+                          rel="noopener noreferrer"
+                          className="activity-media-anchor"
+                          title={`View full ${club.title} logo`}
                         >
-                          <img src={logoSrc} alt={club.name} loading="lazy" />
-                        </div>
-                      )}
-                      <div className="membership-info">
-                        <div
-                          className="membership-name"
-                          style={{ color: theme.text }}
-                        >
-                          {club.name}
-                        </div>
-                        <div className="membership-role">{club.role}</div>
+                          <img
+                            src={logoSrc}
+                            alt={club.title}
+                            className="activity-card-img fit-contain"
+                            loading="lazy"
+                          />
+                          <div className="activity-media-hover-overlay">
+                            <span>View Image ↗</span>
+                          </div>
+                        </a>
                       </div>
+                    )}
+                    <div className="activity-card-body">
+                      <div className="activity-card-meta">
+                        <span className="activity-duration-badge">
+                          {club.duration || club.role}
+                        </span>
+                      </div>
+                      <h3 className="activity-role" style={{ color: theme.text }}>
+                        {club.title}
+                      </h3>
+                      <div className="activity-org">{club.organization}</div>
+                      <p
+                        className="activity-desc"
+                        style={{ color: theme.text, marginBottom: 0 }}
+                      >
+                        {club.description}
+                      </p>
                     </div>
-                  );
-                })}
-              </div>
+                  </div>
+                );
+              })}
             </div>
           )}
         </section>
