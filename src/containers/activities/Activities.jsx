@@ -57,51 +57,70 @@ export default function Activities(props) {
             </div>
 
             <div className="competitions-grid">
-              {activitiesSection.competitions.map((comp, idx) => (
-                <div
-                  key={idx}
-                  className="competition-card"
-                  style={{ backgroundColor: theme.body }}
-                >
-                  <div className="competition-card-top">
-                    <span className={`comp-rank-badge rank-${comp.rankType || "default"}`}>
-                      <FiAward /> {comp.rank}
-                    </span>
-                    <span className="comp-date-text" style={{ color: theme.text }}>
-                      <FiCalendar /> {comp.date}
-                    </span>
-                  </div>
-
-                  {comp.rankDetail && (
-                    <div className="comp-rank-detail">{comp.rankDetail}</div>
-                  )}
-
-                  <h3 className="competition-title" style={{ color: theme.text }}>
-                    {comp.title}
-                  </h3>
-
-                  <div className="competition-meta-row" style={{ color: theme.text }}>
-                    <FiMapPin /> <span>{comp.location}</span>
-                  </div>
-
-                  {comp.project && (
-                    <div className="competition-project" style={{ color: theme.text }}>
-                      <FiCpu /> <span>{comp.project}</span>
+              {activitiesSection.competitions.map((comp, idx) => {
+                const logoSrc = comp.image ? getImage(comp.image) : null;
+                return (
+                  <div
+                    key={idx}
+                    className="competition-card"
+                    style={{ backgroundColor: theme.body }}
+                  >
+                    <div className="competition-header-row">
+                      {logoSrc && (
+                        <div
+                          className="comp-logo-box"
+                          style={{ backgroundColor: comp.image_bg || "#ffffff" }}
+                        >
+                          <img src={logoSrc} alt={comp.title} loading="lazy" />
+                        </div>
+                      )}
+                      <div className="competition-header-content">
+                        <div className="competition-card-top">
+                          <span
+                            className={`comp-rank-badge rank-${comp.rankType || "default"}`}
+                          >
+                            <FiAward /> {comp.rank}
+                          </span>
+                          <span
+                            className="comp-date-text"
+                            style={{ color: theme.text }}
+                          >
+                            <FiCalendar /> {comp.date}
+                          </span>
+                        </div>
+                        {comp.rankDetail && (
+                          <div className="comp-rank-detail">{comp.rankDetail}</div>
+                        )}
+                      </div>
                     </div>
-                  )}
 
-                  {comp.team && (
-                    <div className="competition-team" style={{ color: theme.text }}>
-                      <FiUsers />
-                      <span>
-                        <strong>{comp.team}</strong>
-                        {comp.role ? ` (${comp.role})` : ""}
-                        {comp.teammates ? ` · ${comp.teammates}` : ""}
-                      </span>
+                    <h3 className="competition-title" style={{ color: theme.text }}>
+                      {comp.title}
+                    </h3>
+
+                    <div className="competition-meta-row" style={{ color: theme.text }}>
+                      <FiMapPin /> <span>{comp.location}</span>
                     </div>
-                  )}
-                </div>
-              ))}
+
+                    {comp.project && (
+                      <div className="competition-project" style={{ color: theme.text }}>
+                        <FiCpu /> <span>{comp.project}</span>
+                      </div>
+                    )}
+
+                    {comp.team && (
+                      <div className="competition-team" style={{ color: theme.text }}>
+                        <FiUsers />
+                        <span>
+                          <strong>{comp.team}</strong>
+                          {comp.role ? ` (${comp.role})` : ""}
+                          {comp.teammates ? ` · ${comp.teammates}` : ""}
+                        </span>
+                      </div>
+                    )}
+                  </div>
+                );
+              })}
             </div>
 
             {activitiesSection.participations?.length > 0 && (
@@ -110,31 +129,55 @@ export default function Activities(props) {
                   Also Participated &amp; Ongoing
                 </h3>
                 <div className="participation-list">
-                  {activitiesSection.participations.map((item, idx) => (
-                    <div
-                      key={idx}
-                      className="participation-item"
-                      style={{ backgroundColor: theme.body }}
-                    >
-                      <div className="participation-item-header">
-                        <span className="participation-title" style={{ color: theme.text }}>
-                          {item.title}
-                        </span>
-                        <span className="participation-status-pill">
-                          {item.status} · {item.date}
-                        </span>
-                      </div>
-                      <div className="participation-org">{item.organizer}</div>
-                      {item.project && (
-                        <div className="participation-project" style={{ color: theme.text }}>
-                          Project: {item.project}
+                  {activitiesSection.participations.map((item, idx) => {
+                    const logoSrc = item.image ? getImage(item.image) : null;
+                    return (
+                      <div
+                        key={idx}
+                        className="participation-item"
+                        style={{ backgroundColor: theme.body }}
+                      >
+                        <div className="participation-flex">
+                          {logoSrc && (
+                            <div
+                              className="comp-logo-box participation-logo-box"
+                              style={{ backgroundColor: item.image_bg || "#ffffff" }}
+                            >
+                              <img src={logoSrc} alt={item.title} loading="lazy" />
+                            </div>
+                          )}
+                          <div className="participation-body">
+                            <div className="participation-item-header">
+                              <span
+                                className="participation-title"
+                                style={{ color: theme.text }}
+                              >
+                                {item.title}
+                              </span>
+                              <span className="participation-status-pill">
+                                {item.status} · {item.date}
+                              </span>
+                            </div>
+                            <div className="participation-org">{item.organizer}</div>
+                            {item.project && (
+                              <div
+                                className="participation-project"
+                                style={{ color: theme.text }}
+                              >
+                                Project: {item.project}
+                              </div>
+                            )}
+                            <div
+                              className="participation-detail"
+                              style={{ color: theme.text }}
+                            >
+                              {item.detail}
+                            </div>
+                          </div>
                         </div>
-                      )}
-                      <div className="participation-detail" style={{ color: theme.text }}>
-                        {item.detail}
                       </div>
-                    </div>
-                  ))}
+                    );
+                  })}
                 </div>
               </div>
             )}
@@ -229,40 +272,156 @@ export default function Activities(props) {
 
           {activitiesSection.campusRoles?.length > 0 && (
             <div className="campus-roles-grid">
-              {activitiesSection.campusRoles.map((item, idx) => (
-                <div
-                  key={idx}
-                  className="campus-role-card"
-                  style={{ backgroundColor: theme.body }}
-                >
-                  <div className="activity-card-meta">
-                    <span className="activity-duration-badge">
-                      <FiCalendar /> {item.duration}
-                    </span>
+              {activitiesSection.campusRoles.map((item, idx) => {
+                const imgSrc = item.image ? getImage(item.image) : null;
+                return (
+                  <div
+                    key={idx}
+                    className="activity-card"
+                    style={{ backgroundColor: theme.body }}
+                  >
+                    {imgSrc && (
+                      <div
+                        className="activity-card-media-wrap campus-media-wrap"
+                        style={{ backgroundColor: item.image_bg || "#f8fafc" }}
+                      >
+                        <a
+                          href={imgSrc}
+                          target="_blank"
+                          rel="noopener noreferrer"
+                          className="activity-media-anchor"
+                          title={`View full ${item.role} image`}
+                        >
+                          <img
+                            src={imgSrc}
+                            alt={item.role}
+                            className={`activity-card-img ${
+                              item.image_fit === "cover"
+                                ? "fit-cover-center"
+                                : "fit-contain"
+                            }`}
+                            loading="lazy"
+                          />
+                          <div className="activity-media-hover-overlay">
+                            <span>View Image ↗</span>
+                          </div>
+                        </a>
+                      </div>
+                    )}
+                    <div className="activity-card-body">
+                      <div className="activity-card-meta">
+                        <span className="activity-duration-badge">
+                          <FiCalendar /> {item.duration}
+                        </span>
+                      </div>
+                      <h3 className="activity-role" style={{ color: theme.text }}>
+                        {item.role}
+                      </h3>
+                      <div className="activity-org">{item.organization}</div>
+                      <p
+                        className="activity-desc"
+                        style={{ color: theme.text, marginBottom: 0 }}
+                      >
+                        {item.description}
+                      </p>
+                    </div>
                   </div>
-                  <h3 className="activity-role" style={{ color: theme.text }}>
-                    {item.role}
-                  </h3>
-                  <div className="activity-org">{item.organization}</div>
-                  <p className="activity-desc" style={{ color: theme.text, marginBottom: 0 }}>
-                    {item.description}
-                  </p>
-                </div>
-              ))}
+                );
+              })}
+            </div>
+          )}
+
+          {activitiesSection.athletics?.length > 0 && (
+            <div className="athletics-grid">
+              {activitiesSection.athletics.map((item, idx) => {
+                const imgSrc = item.image ? getImage(item.image) : null;
+                return (
+                  <div
+                    key={idx}
+                    className="activity-card"
+                    style={{ backgroundColor: theme.body }}
+                  >
+                    {imgSrc && (
+                      <div
+                        className="activity-card-media-wrap athletics-media-wrap"
+                        style={{ backgroundColor: item.image_bg || "#f8fafc" }}
+                      >
+                        <a
+                          href={imgSrc}
+                          target="_blank"
+                          rel="noopener noreferrer"
+                          className="activity-media-anchor"
+                          title={`View full ${item.role} photo`}
+                        >
+                          <img
+                            src={imgSrc}
+                            alt={item.role}
+                            className="activity-card-img fit-cover-center"
+                            loading="lazy"
+                          />
+                          <div className="activity-media-hover-overlay">
+                            <span>View Photo ↗</span>
+                          </div>
+                        </a>
+                      </div>
+                    )}
+                    <div className="activity-card-body">
+                      <div className="activity-card-meta">
+                        <span className="activity-duration-badge">
+                          {item.duration}
+                        </span>
+                      </div>
+                      <h3 className="activity-role" style={{ color: theme.text }}>
+                        {item.role}
+                      </h3>
+                      <div className="activity-org">{item.organization}</div>
+                      <p
+                        className="activity-desc"
+                        style={{ color: theme.text, marginBottom: 0 }}
+                      >
+                        {item.description}
+                      </p>
+                    </div>
+                  </div>
+                );
+              })}
             </div>
           )}
 
           {activitiesSection.memberships?.length > 0 && (
-            <div className="memberships-bar">
-              <span className="memberships-label" style={{ color: theme.text }}>
-                Club Memberships:
-              </span>
-              <div className="memberships-tags">
-                {activitiesSection.memberships.map((club, idx) => (
-                  <span key={idx} className="membership-pill">
-                    {club}
-                  </span>
-                ))}
+            <div className="memberships-section">
+              <h3 className="memberships-heading" style={{ color: theme.text }}>
+                Club Memberships
+              </h3>
+              <div className="memberships-grid">
+                {activitiesSection.memberships.map((club, idx) => {
+                  const logoSrc = club.image ? getImage(club.image) : null;
+                  return (
+                    <div
+                      key={idx}
+                      className="membership-card"
+                      style={{ backgroundColor: theme.body }}
+                    >
+                      {logoSrc && (
+                        <div
+                          className="membership-logo-box"
+                          style={{ backgroundColor: club.image_bg || "#ffffff" }}
+                        >
+                          <img src={logoSrc} alt={club.name} loading="lazy" />
+                        </div>
+                      )}
+                      <div className="membership-info">
+                        <div
+                          className="membership-name"
+                          style={{ color: theme.text }}
+                        >
+                          {club.name}
+                        </div>
+                        <div className="membership-role">{club.role}</div>
+                      </div>
+                    </div>
+                  );
+                })}
               </div>
             </div>
           )}

@@ -645,6 +645,8 @@ export const activitiesSection = {
       team: "PLAN B",
       role: "Team Leader",
       teammates: "Shihab",
+      image: "wortec_logo.png",
+      image_bg: "#ffffff",
     },
     {
       title: "IRE Innovation Summit 2026",
@@ -657,6 +659,8 @@ export const activitiesSection = {
       team: "PLAN B",
       role: "Team Leader",
       teammates: "Shihab",
+      image: "university_logo.png",
+      image_bg: "#ffffff",
     },
     {
       title: "BRAC Frugal Innovation",
@@ -670,6 +674,8 @@ export const activitiesSection = {
       team: "Team_nullify",
       role: "Team Leader",
       teammates: "Sufian, Rafi, Sajid",
+      image: "brac_logo.png",
+      image_bg: "#ffffff",
     },
     {
       title: "FastRoboX 1.0 (National Robotics Competition)",
@@ -682,6 +688,8 @@ export const activitiesSection = {
       team: "UFTB-VORQEN",
       role: "Team Leader",
       teammates: "Shibli, Shihab, Rafi, Sufian",
+      image: "bubt_logo.png",
+      image_bg: "#ffffff",
     },
     {
       title: "ImpactX: UFTB Innovation Challenge",
@@ -695,6 +703,8 @@ export const activitiesSection = {
       team: "PLAN B",
       role: "Team Leader",
       teammates: "Shibli, Shihab, Rahat",
+      image: "university_logo.png",
+      image_bg: "#ffffff",
     },
     {
       title: "ICT Olympiad 2026",
@@ -703,6 +713,8 @@ export const activitiesSection = {
       rankType: "semifinalist",
       date: "Apr 9, 2026",
       location: "ICT Olympiad Bangladesh",
+      image: "ictob_logo.png",
+      image_bg: "#ffffff",
     },
     {
       title: "National Robotics Championship (NRC) 2025",
@@ -714,6 +726,8 @@ export const activitiesSection = {
       team: "Algo77",
       role: "Team Leader",
       teammates: "Udoy, Shadikur",
+      image: "nrc_logo.png",
+      image_bg: "#ffffff",
     },
   ],
   participations: [
@@ -725,6 +739,8 @@ export const activitiesSection = {
       detail:
         "Engineering & Innovation (Energy subsection), 300+ participants. Team Leader.",
       project: "Smart Solar-Grid Energy Manager",
+      image: "zrf_logo.png",
+      image_bg: "#ffffff",
     },
     {
       title: "EATL Innovation Hub Startup Pitch Contest",
@@ -734,6 +750,8 @@ export const activitiesSection = {
       detail: "Team PLAN B (Leader). Teammates: Shibli, Shihab.",
       project:
         "SteamPulse: Non-Invasive Wireless Steam-Trap Health and Gas-Loss Monitoring Mesh",
+      image: "eatl_ih_logo.png",
+      image_bg: "#ffffff",
     },
   ],
   activities: [
@@ -788,6 +806,9 @@ export const activitiesSection = {
       role: "Advisor",
       organization: "UFTB Project Archive: An Open Students Community",
       duration: "Ongoing",
+      image: "uftb_project_archive.jpg",
+      image_bg: "#050b18",
+      image_fit: "contain",
       description:
         "Serves as an advisor for UFTB Project Archive: An Open Students Community.",
     },
@@ -795,6 +816,9 @@ export const activitiesSection = {
       role: "Class Representative (CR)",
       organization: "IRE 5th Batch (প্রান্তর‘০৫), UFTB",
       duration: "1st – 4th Semester",
+      image: "ire_batch_cr_prantor05.jpg",
+      image_bg: "#f8fafc",
+      image_fit: "cover",
       description:
         "Served as class representative coordinating academic schedules, faculty communication, and batch updates across the first four semesters.",
     },
@@ -802,18 +826,55 @@ export const activitiesSection = {
       role: "Admission Test Volunteer",
       organization: "GST Admission Test, UFTB",
       duration: "2024–25 & 2025–26",
+      image: "university_logo.png",
+      image_bg: "#ffffff",
+      image_fit: "contain",
       description:
         "Supported exam-day logistics, venue guidance, and candidate assistance during the GST university admission tests.",
     },
+  ],
+  athletics: [
     {
-      role: "Athletics & Inter-Department Sports",
-      organization: "UFTB 5th Batch (প্রান্তর‘০৫) & Dept. of IRE",
-      duration: "Undergraduate",
+      role: "Batch Football Team Captain",
+      organization: "UFTB 5th Batch (প্রান্তর‘০৫)",
+      duration: "Captain",
+      image: "football_captain_prantor05.jpg",
+      image_bg: "#f8fafc",
+      image_fit: "cover",
       description:
-        "Captain of the 5th Batch (প্রান্তর‘০৫) football team. Played for the IRE inter-department football and cricket teams.",
+        "Captained the UFTB 5th Batch (প্রান্তর‘০৫) football team across campus matches and tournaments.",
+    },
+    {
+      role: "Inter-Department Football & Cricket Player",
+      organization: "Dept. of IRE, UFTB",
+      duration: "Player",
+      image: "ire_sports_team.jpg",
+      image_bg: "#f8fafc",
+      image_fit: "cover",
+      description:
+        "Represented the Department of IRE as a player in inter-department football and cricket competitions.",
     },
   ],
-  memberships: ["UFTB AI Community", "UFTB Sports Club", "UFTB Math Squad"],
+  memberships: [
+    {
+      name: "UFTB AI Community",
+      role: "Member",
+      image: "uftb_ai_community.jpg",
+      image_bg: "#008a8e",
+    },
+    {
+      name: "UFTB Sports Club",
+      role: "Member",
+      image: "uftb_sports_club.jpg",
+      image_bg: "#ffffff",
+    },
+    {
+      name: "UFTB Math Squad",
+      role: "Member",
+      image: "uftb_math_squad.jpg",
+      image_bg: "#ffffff",
+    },
+  ],
 };
 
 // Testimonials Section Data
